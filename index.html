@@ -2,11 +2,11 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101b2d">
-<title>競艇・選手情報／今節成績調査 v1.0.13</title>
+<title>競艇・選手情報／今節成績調査 v1.0.14</title>
 <style>
 :root{color-scheme:dark;--bg:#0d1626;--panel:#17263b;--soft:#20354e;--line:#344b69;--fg:#eef5ff;--muted:#b9c9dd;--accent:#71bdfa;--warn:#ffd07a;--danger:#ff9b9b;--ok:#8adcb8}*{box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:system-ui,-apple-system,'Noto Sans JP',sans-serif;background:var(--bg);color:var(--fg);margin:0;line-height:1.5}header{background:#13253b;border-bottom:1px solid var(--line);padding:18px max(14px,calc((100% - 1100px)/2))}header h1{font-size:1.18rem;margin:0}header p{margin:5px 0 0;color:var(--muted);font-size:.84rem}main{max-width:1100px;padding:14px;margin:auto}nav{display:flex;position:sticky;top:0;z-index:10;gap:5px;background:var(--bg);padding:7px 0 11px;overflow-x:auto}button,.filelabel{background:#284b70;border:1px solid #52779d;color:white;padding:11px 14px;border-radius:9px;font:600 .9rem system-ui;cursor:pointer;min-height:43px}button.primary{background:#096cae;border-color:#429bda}button.ghost{background:#263447}button.danger{background:#63394d;border-color:#95677b}button:disabled{opacity:.5;cursor:not-allowed}nav button{white-space:nowrap;min-height:40px}nav button.on{background:#0e70b5;border-color:#75b9f2}.panel{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:15px;margin-bottom:14px}.page{display:none}.page.on{display:block}h2{font-size:1.04rem;margin:0 0 9px}h3{font-size:.97rem;margin:13px 0 7px}p{margin:6px 0;color:var(--muted)}label{font-size:.85rem;color:#d5e2f4;display:block;margin-bottom:4px}input,select,textarea{background:#0e1b2d;border:1px solid #58718e;color:var(--fg);border-radius:8px;padding:10px;font:inherit;width:100%;min-width:0}textarea{min-height:90px;resize:vertical}input[type=checkbox]{width:auto;min-height:16px;accent-color:#55afef}input[type=file]{padding:7px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}.row{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:10px}.row>*{max-width:100%}.muted,small{color:var(--muted)}.hint{border-left:3px solid var(--warn);padding:9px 12px;background:#302c2d;border-radius:6px;margin:9px 0;font-size:.88rem}.hint.good{border-color:var(--ok);background:#17312e}.hint.bad{border-color:var(--danger);background:#382932}.statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin-bottom:12px}.stat{border:1px solid var(--line);padding:11px;border-radius:9px;background:#112039}.stat b{font-size:1.28rem;display:block}.chip{display:inline-block;background:#324a66;border:1px solid #607a98;padding:2px 8px;border-radius:30px;font-size:.75rem;color:#e7f1ff}.chip.warn{background:#533e27;border-color:#9e743d}.chip.ok{background:#204936;border-color:#4c9471}.chip.bad{background:#50333e;border-color:#aa5269}.boat{display:grid;grid-template-columns:45px minmax(0,1fr);gap:10px;align-items:start;border:1px solid var(--line);background:#15253c;padding:12px;border-radius:10px;margin:10px 0}.number{width:42px;height:42px;border-radius:10px;display:grid;place-items:center;font-weight:900;font-size:1.3rem;border:2px solid #8399ad}.n1{background:#fff;color:#151515}.n2{background:#1c1c1c;color:white}.n3{background:#d73b4f;color:#fff}.n4{background:#2767d0;color:#fff}.n5{background:#f2d943;color:#151515}.n6{background:#279b6c;color:#fff}.boat h3{margin:0 0 6px}.fieldgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}.fieldgrid .long{grid-column:span 2}.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:8px;margin:8px 0}table{width:100%;border-collapse:collapse;font-size:.88rem;white-space:nowrap}th,td{border-bottom:1px solid var(--line);padding:9px;text-align:left;vertical-align:top}th{background:#263c58}td input,td select{min-width:85px;max-width:150px}.session td:nth-child(1){position:sticky;left:0;background:#1a2b43;z-index:1}.session th:nth-child(1){position:sticky;left:0;z-index:2}.auditlist{padding-left:22px}.auditlist li{margin:6px 0}.raw{white-space:pre-wrap;word-break:break-all;font-size:.76rem;max-height:170px;overflow:auto;background:#0b192b;border:1px solid var(--line);padding:7px;border-radius:6px}details{margin:8px 0}details summary{cursor:pointer;color:#aad9fd}a{color:#a6d9ff}footer{max-width:1100px;margin:auto;padding:16px;color:var(--muted);font-size:.79rem}.bar{height:6px;background:#0a1422;border-radius:5px;overflow:hidden}.fill{background:#59acd8;height:100%}.log{font-size:.83rem;white-space:pre-wrap}.side{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:5px}.hidden{display:none!important}@media(max-width:500px){main{padding:9px}.panel{padding:11px}input,select,textarea{font-size:16px}.fieldgrid .long{grid-column:auto}button{flex:1}.boat{grid-template-columns:36px minmax(0,1fr);gap:7px}.number{height:36px;width:36px;font-size:1rem}}
 </style></head>
-<body><header><h1>競艇・選手情報／今節成績調査 <span class="chip">v1.0.13</span></h1><p>BOAT RACE公式出走表 → 6選手抽出 → 今節全走の監査 → JSON引き継ぎ｜既存の気象アプリとは独立</p></header>
+<body><header><h1>競艇・選手情報／今節成績調査 <span class="chip">v1.0.14</span></h1><p>BOAT RACE公式出走表 → 6選手抽出 → 今節全走の監査 → JSON引き継ぎ｜既存の気象アプリとは独立</p></header>
 <main>
 <nav aria-label="画面切替"><button class="on" data-page="collect">① 取得</button><button data-page="racers">② 選手6名</button><button data-page="session">③ 今節成績</button><button data-page="past">④ 過去3節</button><button data-page="audit">⑤ 監査・JSON</button></nav>
 <section id="page-collect" class="page on">
@@ -53,11 +53,11 @@
 <p id="queueNotice111" role="status"></p><textarea id="queueCopyBox111" aria-label="選んだ公式URL" rows="5" readonly hidden></textarea>
 <div id="queueRows111"></div></details></section>
 <section class="hint" aria-labelledby="dailyTitle112"><h3 id="dailyTitle112">公式の1日分の成績からまとめて照合</h3>
-<p>先に選手の過去3節ページを読み込んでください。<a href="https://www1.mbrace.or.jp/od2/K/dindex.html" target="_blank" rel="noopener noreferrer">公式の競走成績ダウンロード</a>から開催日のLZHを取得し、解凍した K日付.TXT を選びます。対象選手の既知の走と一致した分だけ、実進入・STを追記します。TXTを送信しません。</p>
+<p>先に選手の過去3節ページを読み込んでください。<a href="https://www1.mbrace.or.jp/od2/K/dindex.html" target="_blank" rel="noopener noreferrer">公式の競走成績ダウンロード</a>から開催日のLZHを取得し、ダウンロードしたまま下で選びます。解凍済みの K日付.TXT も使えます。対象選手の既知の走と一致した分だけ、実進入・STを追記します。ファイルは送信しません。</p>
 <details><summary>必要な日付の公式LZHリンク</summary>
 <p id="dailyGuide113" aria-live="polite"></p><ul id="dailyLinks113"></ul>
 <p class="muted">一覧は読み込み済みの過去3節ページから作ります。リンク先のファイルの有無は自動で確認しません。取得できない日は個別の公式結果ページを使ってください。</p></details>
-<label for="dailyFiles112">解凍済み公式TXT（最大10件）</label><input type="file" id="dailyFiles112" accept=".txt,text/plain" multiple disabled><p id="dailyStatus112" role="status"></p>
+<label for="dailyFiles112">公式LZH／解凍済みTXT（最大10件）</label><input type="file" id="dailyFiles112" accept=".lzh,.txt,application/x-lzh,application/x-lha,text/plain" multiple disabled><p id="dailyStatus112" role="status"></p>
 </section>
 <section class="hint" aria-labelledby="auditPastTitle107">
 <h3 id="auditPastTitle107">過去3節の不足チェック</h3>
@@ -78,10 +78,10 @@
 <p id="combinedStatus102" role="status"></p><div class="row"><button class="primary" id="combinedSave102" disabled>統合JSONを保存</button></div></div><div class="panel"><h2>④ 監査結果</h2><div class="statgrid" id="stats"></div><div id="cutoffWarning" class="hint">締切時刻を確認してください。</div><div class="row"><button id="runAudit" class="primary">全項目を再監査</button><button id="saveLocal">端末へ保存</button></div><h3>不足・矛盾の一覧</h3><ol id="issues" class="auditlist"></ol></div>
 <div class="panel"><h2>要約室用：対象より前の今節成績</h2><p>開催日とRで順序を照合します。対象R以降と日付・R不明の走は除外します。締切前に掲載済みだったかは未確認のため、出力は参考用です。</p><p id="researchStatus101" role="status">レースを選んでください。</p><div class="row"><button class="primary" id="saveResearch101" disabled>要約室用JSONを保存</button></div></div>
 <div class="panel"><h2>編集用バックアップ（全記録）</h2><p>対象R以降や未確認の記録を含む場合があります。要約室には上の参考用JSONを使ってください。</p><p>schema: <code>boat-racer-session-audit/1.0</code>。出典・取得時刻・監査状態・事後情報リスクを一緒に出力します。</p><div class="row"><button id="copyJson" class="primary">バックアップをコピー</button><button id="saveJson">バックアップを保存</button><label class="filelabel" for="importJson">JSONインポート</label><input class="hidden" id="importJson" type="file" accept="application/json,.json"></div><p>JSONインポート時、同じレースの保存データが存在する場合は上書きせず中止します。</p><label for="jsonPreview">JSONプレビュー</label><textarea id="jsonPreview" readonly style="min-height:250px;font:12px ui-monospace,monospace"></textarea></div></section>
-</main><footer>v1.0.13 / 端末内localStorage / 公式サイトとWorkerの利用条件・負荷に配慮 / APIキー不要 / 自動抽出≠原資料照合済 / 買い目やランク評価は実施しません</footer>
+</main><footer>v1.0.14 / 端末内localStorage / 公式サイトとWorkerの利用条件・負荷に配慮 / APIキー不要 / 自動抽出≠原資料照合済 / 買い目やランク評価は実施しません</footer>
 <script>
 (()=>{'use strict';
-const V='1.0.13', SCHEMA='boat-racer-session-audit/1.0', PREFIX='boat_racer_session_v1_', DEFAULT_RELAY='https://boat-surface-relay.yuuki20130216.workers.dev/';
+const V='1.0.14', SCHEMA='boat-racer-session-audit/1.0', PREFIX='boat_racer_session_v1_', DEFAULT_RELAY='https://boat-surface-relay.yuuki20130216.workers.dev/';
 const VENUES={'01':'桐生','02':'戸田','03':'江戸川','04':'平和島','05':'多摩川','06':'浜名湖','07':'蒲郡','08':'常滑','09':'津','10':'三国','11':'びわこ','12':'住之江','13':'尼崎','14':'鳴門','15':'丸亀','16':'児島','17':'宮島','18':'徳山','19':'下関','20':'若松','21':'芦屋','22':'福岡','23':'唐津','24':'大村'};
 const BRANCHES=['北海道','青森','岩手','宮城','秋田','山形','福島','茨城','栃木','群馬','埼玉','千葉','東京','神奈川','新潟','富山','石川','福井','山梨','長野','岐阜','静岡','愛知','三重','滋賀','京都','大阪','兵庫','奈良','和歌山','鳥取','島根','岡山','広島','山口','徳島','香川','愛媛','高知','福岡','佐賀','長崎','熊本','大分','宮崎','鹿児島','沖縄'];
 const $=id=>document.getElementById(id), esc=s=>String(s??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
@@ -1279,8 +1279,129 @@ function renderDailyLinks113(current){
   fragment.append(li);
  }
  list.replaceChildren(fragment);
- guide.textContent=dates.length?'未照合の '+dates.length+'日分。LZHを解凍して、下の欄からTXTを読み込んでください。':!audit?'出走表と今節初日を確認してください。':!audit.racers.some(r=>r.profileRead)?'先に選手の過去3節ページを読み込んでください。':'読み込み済みの候補に、成績TXTで補える未照合の走はありません。';
+ guide.textContent=dates.length?'未照合の '+dates.length+'日分。公式LZHをダウンロードし、下の欄から直接読み込んでください。':!audit?'出走表と今節初日を確認してください。':!audit.racers.some(r=>r.profileRead)?'先に選手の過去3節ページを読み込んでください。':'読み込み済みの候補に、成績TXTで補える未照合の走はありません。';
 }
+// Narrow in-memory BOAT RACE K/LH5 reader; format reference: LHa header.doc.md
+// https://github.com/jca02266/lha/blob/master/header.doc.md
+// LH5 table decoding rules adapted from Lhasa (copyright below).
+/*
+Copyright (c) 2011, 2012, Simon Howard
+
+Permission to use, copy, modify, and/or distribute this software
+for any purpose with or without fee is hereby granted, provided
+that the above copyright notice and this permission notice appear
+in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL
+WARRANTIES WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE
+AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT, INDIRECT, OR
+CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM
+LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT,
+NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN
+CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+*/
+function crcK114(bytes){
+ let c=0;
+ for(let i=0;i<bytes.length;i++){
+  c^=bytes[i];
+  for(let q=0;q<8;q++)c=(c>>>1)^((c&1)?0xa001:0);
+ }
+ return c;
+}
+function expandLH5114(src,size){
+ const fail=()=>{throw Error('圧縮データが壊れているか、対応範囲外です。');};
+ if(src.length<7||src.length>512000||!Number.isSafeInteger(size)||size<1||size>2000000)fail();
+ const out=new Uint8Array(size);
+ let bit=0,p=0,symbols=0,blocks=0,work=0;
+ function bits(n){
+  if(bit+n>src.length*8||(work+=n)>15000000)fail();
+  let x=0;
+  for(let i=0;i<n;i++,bit++)x=(x<<1)|((src[bit>>>3]>>>(7-(bit&7)))&1);
+  return x;
+ }
+ function tree(lens){
+  if((work+=lens.length)>15000000)fail();
+  const counts=new Uint16Array(17),codes=new Uint32Array(17),ends=new Uint16Array(17);
+  const byLength=Array.from({length:17},()=>[]);
+  lens.forEach((n,i)=>{if(n){if(n>16)fail();++counts[n];byLength[n].push(i);}});
+  for(let i=1;i<17;i++){codes[i]=(codes[i-1]+counts[i-1])<<1;ends[i]=counts[i];}
+  if(codes[16]+counts[16]!==65536)fail();
+  return ()=>{
+   let x=0;
+   for(let i=1;i<17;i++){x=(x<<1)|bits(1);const off=x-codes[i];if(off>=0&&off<ends[i])return byLength[i][off];}
+   fail();
+  };
+ }
+ function lengths(field,maximum,skip){
+  const count=bits(field);
+  if(!count){const symbol=bits(field);if(symbol>=maximum)fail();return ()=>symbol;}
+  if(count>maximum)fail();
+  const lens=new Uint8Array(count);
+  for(let i=0;i<count;){
+   let n=bits(3);
+   if(n===7){while(bits(1)){if(++n>16)fail();}}
+   lens[i++]=n;
+   if(skip&&i===3){
+    const padding=bits(2);
+    // LHa permits the skipped zero lengths to go beyond n.
+    i+=padding;
+   }
+  }
+  return tree(lens);
+ }
+ function commands(temp){
+  const n=bits(9);
+  if(!n){const symbol=bits(9);if(symbol>=510)fail();return ()=>symbol;}
+  if(n>510)fail();
+  const lens=new Uint8Array(n);
+  for(let i=0;i<n;){
+   const symbol=temp();
+   if(symbol<3){i+=symbol===0?1:symbol===1?bits(4)+3:bits(9)+20;if(i>n)fail();}
+   else lens[i++]=symbol-2;
+  }
+  return tree(lens);
+ }
+ let decode,offset;
+ while(p<size){
+  if(!symbols){
+   if(++blocks>12000)fail();
+   symbols=bits(16);
+   if(!symbols||symbols>size-p)fail();
+   const temp=lengths(5,19,true);
+   decode=commands(temp);offset=lengths(4,14,false);
+  }
+  symbols--;
+  const c=decode();
+  if(c<256)out[p++]=c;
+  else{
+   const n=c-253, k=offset(), distance=(k<2?k:(1<<(k-1))+bits(k-1))+1;
+   if(distance>8192||p+n>size)fail();
+   for(let j=0;j<n;j++){out[p]=p>=distance?out[p-distance]:32;p++;}
+  }
+ }
+ const remainder=src.length*8-bit;
+ if(symbols||remainder>7||bits(remainder)!==0)fail();
+ return out;
+}
+function extractK114(data,filename){
+ const fail=()=>{throw Error('公式Kの単一TXTを収録した対応LZH形式ではありません。解凍済みTXTも選べます。');};
+ if(data.byteLength<43||data.byteLength>512000||!/^K\d{6}\.lzh$/i.test(filename))fail();
+ const b=new Uint8Array(data), v=new DataView(data);
+ // Only the byte layout observed in the official archives: exact level-0 header,
+ // ASCII KYYMMDD.TXT, one -lh5- member, mandatory single-byte EOF marker.
+ if(b[0]!==33||b[19]!==0x20||b[20]!==0||b[21]!==11||String.fromCharCode(...b.subarray(2,7))!=='-lh5-')fail();
+ const at=35, packed=v.getUint32(7,true), size=v.getUint32(11,true), end=at+packed;
+ if(size<1||size>2000000||packed<7||end!==b.length-1||b[end]!==0)fail();
+ let sum=0;for(let i=2;i<at;i++)sum=(sum+b[i])&255;
+ if(sum!==b[1])fail();
+ const name=String.fromCharCode(...b.subarray(22,33));
+ if(!/^K\d{6}\.txt$/i.test(name)||name.slice(1,7)!==filename.slice(1,7))fail();
+ const plain=expandLH5114(b.subarray(at,end),size);
+ if(crcK114(plain)!==v.getUint16(33,true))throw Error('展開後のCRCが一致しません。ファイルを取得し直してください。');
+ return {plain,name};
+}
+
 function renderDaily112(){
  $('dailyFiles112').disabled=![...official104.values()].some(a=>a.meetings.some(m=>m.runs.length));
  $('dailyStatus112').textContent=dailyNotice112;
@@ -1296,12 +1417,15 @@ $('dailyFiles112').onchange=async e=>{
  for(const file of files){
   if(!active())return;
   try{
-   if(file.size>2000000)throw Error('2 MB以下の公式TXTを選んでください。');
-   if(!/^K\d{6}\.txt$/i.test(file.name))throw Error('LZHを解凍し、Kに続く6桁の数字があるTXTを選んでください。');
+   const archive=/^K\d{6}\.lzh$/i.test(file.name);
+   if(!archive&&!/^K\d{6}\.txt$/i.test(file.name))throw Error('Kに続く6桁の日付が付いた公式LZHまたはTXTを選んでください。');
+   const limit=archive?512000:2000000;
+   if(file.size>limit)throw Error(archive?'512 KB以下の公式LZHを選んでください。':'2 MB以下の公式TXTを選んでください。');
    const data=await file.arrayBuffer();if(!active())return;
-   if(data.byteLength>2000000)throw Error('2 MB以下の公式TXTを選んでください。');
-   const html=new TextDecoder('shift_jis',{fatal:true}).decode(data);
-   notes.push(acceptDaily112(html,current,file.name));
+   if(data.byteLength>limit)throw Error('公式ファイルのサイズが上限を超えています。');
+   const extracted=archive?extractK114(data,file.name):{plain:data,name:file.name};
+   const html=new TextDecoder('shift_jis',{fatal:true}).decode(extracted.plain);
+   notes.push(acceptDaily112(html,current,extracted.name));
   }catch(e2){notes.push(file.name+'：'+e2.message);}
  }
  if(active()){dailyNotice112=notes.join(' ／ ');renderResearch101();}
