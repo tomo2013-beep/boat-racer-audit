@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101b2d">
-<title>競艇・選手情報／今節成績調査 v1.0.55</title>
+<title>競艇・選手情報／今節成績調査 v1.0.56</title>
 <style>
 :root{color-scheme:dark;--bg:#0d1626;--panel:#17263b;--soft:#20354e;--line:#344b69;--fg:#eef5ff;--muted:#b9c9dd;--accent:#71bdfa;--warn:#ffd07a;--danger:#ff9b9b;--ok:#8adcb8}*{box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:system-ui,-apple-system,'Noto Sans JP',sans-serif;background:var(--bg);color:var(--fg);margin:0;line-height:1.5}header{background:#13253b;border-bottom:1px solid var(--line);padding:18px max(14px,calc((100% - 1100px)/2))}header h1{font-size:1.18rem;margin:0}header p{margin:5px 0 0;color:var(--muted);font-size:.84rem}main{max-width:1100px;padding:14px;margin:auto}nav{display:flex;position:sticky;top:0;z-index:10;gap:5px;background:var(--bg);padding:7px 0 11px;overflow-x:auto}button,.filelabel{background:#284b70;border:1px solid #52779d;color:white;padding:11px 14px;border-radius:9px;font:600 .9rem system-ui;cursor:pointer;min-height:43px}button.primary{background:#096cae;border-color:#429bda}button.ghost{background:#263447}button.danger{background:#63394d;border-color:#95677b}button:disabled{opacity:.5;cursor:not-allowed}nav button{white-space:nowrap;min-height:40px}nav button.on{background:#0e70b5;border-color:#75b9f2}.panel{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:15px;margin-bottom:14px}.page{display:none}.page.on{display:block}h2{font-size:1.04rem;margin:0 0 9px}h3{font-size:.97rem;margin:13px 0 7px}p{margin:6px 0;color:var(--muted)}label{font-size:.85rem;color:#d5e2f4;display:block;margin-bottom:4px}input,select,textarea{background:#0e1b2d;border:1px solid #58718e;color:var(--fg);border-radius:8px;padding:10px;font:inherit;width:100%;min-width:0}textarea{min-height:90px;resize:vertical}input[type=checkbox]{width:auto;min-height:16px;accent-color:#55afef}input[type=file]{padding:7px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}.row{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:10px}.row>*{max-width:100%}.muted,small{color:var(--muted)}.hint{border-left:3px solid var(--warn);padding:9px 12px;background:#302c2d;border-radius:6px;margin:9px 0;font-size:.88rem}.hint.good{border-color:var(--ok);background:#17312e}.hint.bad{border-color:var(--danger);background:#382932}.statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin-bottom:12px}.stat{border:1px solid var(--line);padding:11px;border-radius:9px;background:#112039}.stat b{font-size:1.28rem;display:block}.chip{display:inline-block;background:#324a66;border:1px solid #607a98;padding:2px 8px;border-radius:30px;font-size:.75rem;color:#e7f1ff}.chip.warn{background:#533e27;border-color:#9e743d}.chip.ok{background:#204936;border-color:#4c9471}.chip.bad{background:#50333e;border-color:#aa5269}.boat{display:grid;grid-template-columns:45px minmax(0,1fr);gap:10px;align-items:start;border:1px solid var(--line);background:#15253c;padding:12px;border-radius:10px;margin:10px 0}.number{width:42px;height:42px;border-radius:10px;display:grid;place-items:center;font-weight:900;font-size:1.3rem;border:2px solid #8399ad}.n1{background:#fff;color:#151515}.n2{background:#1c1c1c;color:white}.n3{background:#d73b4f;color:#fff}.n4{background:#2767d0;color:#fff}.n5{background:#f2d943;color:#151515}.n6{background:#279b6c;color:#fff}.boat h3{margin:0 0 6px}.fieldgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}.fieldgrid .long{grid-column:span 2}.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:8px;margin:8px 0}table{width:100%;border-collapse:collapse;font-size:.88rem;white-space:nowrap}th,td{border-bottom:1px solid var(--line);padding:9px;text-align:left;vertical-align:top}th{background:#263c58}td input,td select{min-width:85px;max-width:150px}.session td:nth-child(1){position:sticky;left:0;background:#1a2b43;z-index:1}.session th:nth-child(1){position:sticky;left:0;z-index:2}.auditlist{padding-left:22px}.auditlist li{margin:6px 0}.raw{white-space:pre-wrap;word-break:break-all;font-size:.76rem;max-height:170px;overflow:auto;background:#0b192b;border:1px solid var(--line);padding:7px;border-radius:6px}details{margin:8px 0}details summary{cursor:pointer;color:#aad9fd}a{color:#a6d9ff}footer{max-width:1100px;margin:auto;padding:16px;color:var(--muted);font-size:.79rem}.bar{height:6px;background:#0a1422;border-radius:5px;overflow:hidden}.fill{background:#59acd8;height:100%}.log{font-size:.83rem;white-space:pre-wrap}.side{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:5px}.hidden{display:none!important}@media(max-width:500px){main{padding:9px}.panel{padding:11px}input,select,textarea{font-size:16px}.fieldgrid .long{grid-column:auto}button{flex:1}.boat{grid-template-columns:36px minmax(0,1fr);gap:7px}.number{height:36px;width:36px;font-size:1rem}}
 /* Everyday workflow, with all original controls available in disclosures. */
@@ -32,7 +32,7 @@ nav.simple131 button{font-size:clamp(.81rem,2.6vw,1.03rem);min-width:0;white-spa
 <meta name="apple-mobile-web-app-title" content="選手調査">
 <meta name="apple-mobile-web-app-capable" content="yes">
 </head>
-<body><header><h1>競艇・選手情報／今節成績調査 <span class="chip">v1.0.55</span></h1><p>出走表・今節成績・過去3節を1つにまとめる</p></header>
+<body><header><h1>競艇・選手情報／今節成績調査 <span class="chip">v1.0.56</span></h1><p>出走表・今節成績・過去3節を1つにまとめる</p></header>
 <main>
 
 <nav class="simple131" aria-label="調査の手順"><button class="on" data-page="collect" aria-current="step">1 出走表</button><button data-page="past">2 過去3節</button><button data-page="course">コース別</button><button data-page="audit">3 確認・出力</button></nav>
@@ -42,7 +42,7 @@ nav.simple131 button{font-size:clamp(.81rem,2.6vw,1.03rem);min-width:0;white-spa
 <div class="panel quick131"><h2>出走表を読み込む</h2>
 <label for="raceUrl">公式出走表URL</label><input id="raceUrl" type="url" inputmode="url" autocomplete="off" spellcheck="false" placeholder="BOAT RACEの出走表URLを貼る">
 <button id="fetch" class="primary" type="button">出走表を読み込む</button></div>
-<div class="panel" id="candidate131" hidden><div class="side"><h2>読み取った選手を確認</h2><span id="pendingBadge" class="chip">0人</span></div><div id="pendingList"><p>まだ候補はありません。</p></div><div class="row"><button id="apply" class="primary" disabled>候補を6選手に反映（要確認）</button><button id="showSource" class="ghost">元資料の抜粋を見る</button></div><details id="sourceDetails"><summary>取得HTML・元資料の抜粋</summary><p>元HTML全体はアプリの実行中だけ保持します（ローカル保存対象外）。</p><pre class="raw" id="sourceSnippet">未取得</pre><div class="row"><button id="downloadHtml" disabled>取得HTMLを保存</button></div></details></div>
+<div class="panel" id="candidate131" hidden><div class="side"><h2>読み取った選手を確認</h2><span id="pendingBadge" class="chip">0人</span></div><details id="startCompare156" hidden><summary id="startCompareSummary156">保存済みの平均ST・F/Lと比較</summary><p>公式に数値がある項目だけ選べます。初めはすべて未選択です。反映した艇の基本情報は再確認扱いになり、今節成績や他の入力は残ります。</p><p id="startCompareSource156"></p><div id="startCompareRows156"></div><button type="button" id="startApply156" disabled>選んだ項目だけ修正</button></details><div id="pendingList"><p>まだ候補はありません。</p></div><div class="row"><button id="apply" class="primary" disabled>候補を6選手に反映（要確認）</button><button id="showSource" class="ghost">元資料の抜粋を見る</button></div><details id="sourceDetails"><summary>取得HTML・元資料の抜粋</summary><p>元HTML全体はアプリの実行中だけ保持します（ローカル保存対象外）。</p><pre class="raw" id="sourceSnippet">未取得</pre><div class="row"><button id="downloadHtml" disabled>取得HTMLを保存</button></div></details></div>
 <details id="fallback131" class="panel advanced131"><summary>読み込めないとき：ファイル・貼り付け</summary><div class="detail131"><div class="flow131"><button id="officialOpen" type="button">公式出走表を開く</button><button id="identify" type="button">URLだけでレースを選ぶ</button></div><p>公式出走表のHTMLを保存・コピーできる場合はここへ貼り付けて抽出できます。通常の画面本文でも選手名候補だけ抽出を試みますが、今節成績の自動構造化はできません。</p><p>iPhone Safariの共有から保存したWebアーカイブも直接読み込めます。ページ保存時は「Webアーカイブ」を選び、ZIPならファイルアプリで展開してから選んでください。</p><label for="raceHtmlFile109">保存した公式出走表（HTML／Safari Webアーカイブ）</label><input id="raceHtmlFile109" type="file" accept=".html,.htm,.webarchive,text/html,application/x-webarchive"><textarea id="htmlPaste" placeholder="<!DOCTYPE html>... または公式本文"></textarea><div class="row"><button id="pasteParse">貼り付け内容から候補を抽出</button><button id="clearPaste" class="ghost">入力欄を消す</button></div></div></details>
 <details class="panel advanced131"><summary>取得設定・時刻の詳細</summary><div class="detail131"><label for="relayUrl" style="margin-top:10px">Cloudflare Worker（既設・変更しません）</label><input id="relayUrl" spellcheck="false" value="https://boat-surface-relay.yuuki20130216.workers.dev/"><div class="grid"><div><label for="deadline">締切予定時刻（必要な場合だけ手入力・JST）</label><input id="deadline" type="datetime-local"><p id="deadlineStatus123" class="hint" role="status"></p></div><div><label for="published">資料の公開・更新時刻（不明なら空欄）</label><input id="published" type="datetime-local"></div></div><p>取得時刻は自動記録します。<b>取得時刻と公開時刻は別物</b>です。締切後の取得物を締切前の確定情報として扱いません。</p></div></details>
 <div id="reviewHome131" class="panel flow131" hidden><button data-page="racers">選手6名を確認</button><button data-page="session">今節成績を確認</button><button data-page="past" class="primary">過去3節へ</button></div>
@@ -185,10 +185,10 @@ nav.simple131 button{font-size:clamp(.81rem,2.6vw,1.03rem);min-width:0;white-spa
 <p id="combinedCopyStatus117" role="status"></p><div id="combinedCopyFallback117" hidden><label for="combinedCopyText117">コピー用の統合JSON</label><textarea id="combinedCopyText117" rows="6" readonly></textarea></div></div><details class="panel advanced131"><summary>監査の詳細・端末への保存</summary><div class="detail131"><div class="statgrid" id="stats"></div><div id="cutoffWarning" class="hint">締切時刻を確認してください。</div><div class="row"><button id="runAudit" class="primary">全項目を再監査</button><button id="saveLocal">端末へ保存</button></div><h3>不足・矛盾の一覧</h3><ol id="issues" class="auditlist"></ol></div></details>
 <details class="panel advanced131"><summary>今節成績だけを出力</summary><div class="detail131"><p>開催日とRで順序を照合します。対象R以降と日付・R不明の走は除外します。締切前に掲載済みだったかは未確認のため、出力は参考用です。</p><p id="researchStatus101" role="status">レースを選んでください。</p><div class="row"><button class="primary" id="saveResearch101" disabled>要約室用JSONを保存</button></div></div></details>
 <details class="panel advanced131"><summary>編集用バックアップ・読み込み</summary><div class="detail131"><p>対象R以降や未確認の記録を含む場合があります。要約室には上の参考用JSONを使ってください。</p><p>schema: <code>boat-racer-session-audit/1.0</code>。出典・取得時刻・監査状態・事後情報リスクを一緒に出力します。</p><div class="row"><button id="copyJson" class="primary">バックアップをコピー</button><button id="saveJson">バックアップを保存</button><label class="filelabel" for="importJson">JSONインポート</label><input class="hidden" id="importJson" type="file" accept="application/json,.json"></div><p>JSONインポート時、同じレースの保存データが存在する場合は上書きせず中止します。</p><label for="jsonPreview">JSONプレビュー</label><textarea id="jsonPreview" readonly style="min-height:250px;font:12px ui-monospace,monospace"></textarea></div></details></section>
-</main><footer>v1.0.55 / 端末内localStorage / 公式サイトとWorkerの利用条件・負荷に配慮 / APIキー不要 / 自動抽出≠原資料照合済 / 買い目やランク評価は実施しません</footer>
+</main><footer>v1.0.56 / 端末内localStorage / 公式サイトとWorkerの利用条件・負荷に配慮 / APIキー不要 / 自動抽出≠原資料照合済 / 買い目やランク評価は実施しません</footer>
 <script>
 (()=>{'use strict';
-const V='1.0.55', SCHEMA='boat-racer-session-audit/1.0', PREFIX='boat_racer_session_v1_', DEFAULT_RELAY='https://boat-surface-relay.yuuki20130216.workers.dev/';
+const V='1.0.56', SCHEMA='boat-racer-session-audit/1.0', PREFIX='boat_racer_session_v1_', DEFAULT_RELAY='https://boat-surface-relay.yuuki20130216.workers.dev/';
 const VENUES={'01':'桐生','02':'戸田','03':'江戸川','04':'平和島','05':'多摩川','06':'浜名湖','07':'蒲郡','08':'常滑','09':'津','10':'三国','11':'びわこ','12':'住之江','13':'尼崎','14':'鳴門','15':'丸亀','16':'児島','17':'宮島','18':'徳山','19':'下関','20':'若松','21':'芦屋','22':'福岡','23':'唐津','24':'大村'};
 const BRANCHES=['北海道','青森','岩手','宮城','秋田','山形','福島','茨城','栃木','群馬','埼玉','千葉','東京','神奈川','新潟','富山','石川','福井','山梨','長野','岐阜','静岡','愛知','三重','滋賀','京都','大阪','兵庫','奈良','和歌山','鳥取','島根','岡山','広島','山口','徳島','香川','愛媛','高知','福岡','佐賀','長崎','熊本','大分','宮崎','鹿児島','沖縄'];
 const $=id=>document.getElementById(id), esc=s=>String(s??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
@@ -199,7 +199,7 @@ function parseURL(value){let u;try{u=new URL(value)}catch{throw Error('URLの形
 function makeRace(r){return {schema:SCHEMA,appVersion:V,identity:r,deadline:'',publishedAt:'',source:{url:r.url,retrievedAt:'',type:'',relayedVia:'',pageIdentityStatus:'未確認',pageIdentityEvidence:'',rawHtmlAvailable:false},racers:Array.from({length:6},(_,i)=>blank(i+1)),createdAt:now(),updatedAt:now(),audit:{issues:[],count:0,cutoff:{status:'未確認',reason:'締切時刻・資料更新時刻の確認が必要'}},revision:0}}
 function key(r){return PREFIX+r.identity.key}
 function getSaved(r){try{const x=localStorage.getItem(key(r));return x?JSON.parse(x):null}catch{return null}}
-function save(){if(!state)return;state.updatedAt=now();state.revision=(state.revision||0)+1;try{localStorage.setItem(key(state),JSON.stringify(state));$('fetchLog').dataset.saved='true'}catch(e){setLog('保存できません：'+e.message,'bad')}}
+function save(){if(!state)return;state.updatedAt=now();state.revision=(state.revision||0)+1;try{localStorage.setItem(key(state),JSON.stringify(state));$('fetchLog').dataset.saved='true';return true}catch(e){setLog('保存できません：'+e.message,'bad');return false}}
 function setLog(t,type=''){let el=$('fetchLog');el.className='hint '+type;el.textContent=t;el.hidden=!t;}
 function changePage(p){activePage=p;document.querySelectorAll('nav button').forEach(b=>{let active=b.dataset.page===(['racers','session'].includes(p)?'collect':p);b.classList.toggle('on',active);if(active)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current');});document.querySelectorAll('.page').forEach(e=>e.classList.toggle('on',e.id==='page-'+p));if(p==='audit')renderAudit()}
 function setupRace(){let r=parseURL($('raceUrl').value.trim());let old=getSaved({identity:r});if(state&&state.identity.key===r.key)return state;state=old&&old.schema===SCHEMA?old:makeRace(r);pending=[];snapshot='';extraction={};$('deadline').value=state.deadline||'';$('published').value=state.publishedAt||'';renderAll();setLog(old?'保存済みレースを読み込みました。以前のデータは変更していません。':'レースを指定しました。公式HTMLはまだ取得していません。');return state}
@@ -244,10 +244,10 @@ let isRace=x=>/^(?:[1-9]|1[0-2])R?$/.test(x),isCourse=x=>/^[1-6]$/.test(x),isST=
 let one={day,slot:slot||seq,raceNumber:'',course:'',st:'',finish:'',incident:'',raw:txt,sourceStatus:'未確認',manualChecked:false,verifiedAt:'',sourceUrl:'',parseStatus:'未解析'};
 if(tokens.length===4&&isRace(tokens[0])&&isCourse(tokens[1])&&isST(tokens[2])&&isFinish(tokens[3])){one.raceNumber=tokens[0].replace('R','');one.course=tokens[1];one.st=tokens[2];one.finish=tokens[3];one.incident=/^(?:F|L|失|転|落|欠|妨|不|待|沈|エ|返|出|除)/.test(one.finish)?one.finish:'';one.parseStatus='抽出済み'}
 return one}
-function parseRow(tr,headers){let cells=[...tr.querySelectorAll(':scope > td')];if(cells.length<3)return null;let boatCellIndex=cells.findIndex(x=>/\bis-boatColor[1-6]\b/.test(x.className||''));if(boatCellIndex===-1){let s=nodeText(cells[0]);if(/^[1-6]$/.test(s))boatCellIndex=0}
+function parseRow(tr,headers,startCapture){let cells=[...tr.querySelectorAll(':scope > td')];if(cells.length<3)return null;let boatCellIndex=cells.findIndex(x=>/\bis-boatColor[1-6]\b/.test(x.className||''));if(boatCellIndex===-1){let s=nodeText(cells[0]);if(/^[1-6]$/.test(s))boatCellIndex=0}
 if(boatCellIndex<0)return null;let n=Number(norm103(nodeText(cells[boatCellIndex])).match(/^[1-6]$/)?.[0]||0);if(!n)return null;
 let regIndex=cells.findIndex((cell,i)=>i>boatCellIndex&&i<Math.min(boatCellIndex+4,cells.length)&&getReg(cell));if(regIndex<0)return null;let x=blank(n),rc=cells[regIndex],lines=nodeLines(rc),full=lines.join(' ');x.registrationNumber=getReg(rc);x.name=racerName(rc);x.grade=(full.match(/\b(A1|A2|B1|B2)\b/)||[])[1]||'';x.branch=BRANCHES.find(s=>new RegExp('(?:^|[ /])'+s+'(?:[ /]|$)').test(full))||'';x.raw=nodeText(tr).slice(0,1800);x.basicStatus='取得済み';
-let paired=cells.map((cell,i)=>({cell,i,head:headers[i]||''}));let recognized={};for(const {cell,i,head} of paired){if(i<=regIndex)continue;let type=mapHead(head);if(type==='national'&&!recognized.national){x.national=dataFromRates(cell);recognized.national=1}if(type==='local'&&!recognized.local){x.local=dataFromRates(cell);recognized.local=1}if(type==='avgST'&&!recognized.avgST){Object.assign(x,readStartStats155(cell,head));recognized.avgST=1}}
+let paired=cells.map((cell,i)=>({cell,i,head:headers[i]||''}));let recognized={};for(const {cell,i,head} of paired){if(i<=regIndex)continue;let type=mapHead(head);if(type==='national'&&!recognized.national){x.national=dataFromRates(cell);recognized.national=1}if(type==='local'&&!recognized.local){x.local=dataFromRates(cell);recognized.local=1}if(type==='avgST'&&!recognized.avgST){const start=readStartStats155(cell,head);Object.assign(x,start);if(startCapture)Object.assign(startCapture,start);recognized.avgST=1}}
 // Only use fallback columns if header confirms the table is a standard racecard.
 const headAll=headers.join('');if(!recognized.national&&headAll.includes('全国')&&cells[regIndex+1]){x.national=dataFromRates(cells[regIndex+1])}
 if(!recognized.local&&headAll.includes('当地')&&cells[regIndex+2]){x.local=dataFromRates(cells[regIndex+2])}
@@ -391,15 +391,17 @@ function parseDocument(html,requested){let doc=sourceDoc109(html);if(!doc.body)t
 let identityStatus='未確認',idEvidence='ページ内の対象日・場・Rの確定識別子を確認できません';for(const el of [...doc.querySelectorAll('link[rel="canonical"],meta[property="og:url"]')]){let href=el.getAttribute('href')||el.getAttribute('content')||'';try{let u=new URL(href,requested.url);if(u.hostname==='www.boatrace.jp'&&u.pathname.includes('/race/racelist')&&['hd','jcd','rno'].every(k=>u.searchParams.has(k))){let a=parseURL(u.href);if(a.key!==requested.key)throw Error('公式HTML内のレース識別子が要求URLと異なります');identityStatus='候補一致';idEvidence='canonical/og:url に日付・場・Rが一致';break}}catch(e){if(e.message.includes('識別子が要求URLと異なります'))throw e}}
 const event103=meeting103(doc,requested);
 if(event103&&identityStatus==='未確認'){identityStatus='候補一致';idEvidence='開催日タブ・直前情報リンクの日付・場・Rが一致';}
-let found=new Map(),rowsExamined=0,tableLog=[];let tables=[...doc.querySelectorAll('table')];
+let found=new Map(),rowsExamined=0,tableLog=[],startEvidence156={};let tables=[...doc.querySelectorAll('table')];
 const officialTables103=tables.filter(t=>cardLayout103(t)&&t.tBodies.length===6&&[...t.tBodies].every(b=>b.rows.length===4));for(let ti=0;ti<tables.length;ti++){const tb=tables[ti],layout=officialTables103.length===1&&officialTables103[0]===tb?cardLayout103(tb):null;
 if(officialTables103.length===1&&!layout)continue;
 let heads=headerColumns(tb),tableCandidates=[];
 if(layout){
  for(const body of tb.tBodies){
-  const r=parseRow(body.rows[0],heads);
+  const captured={};
+  const r=parseRow(body.rows[0],heads,captured);
   if(r){
    const verified=profileMatches119(body.rows[0],r,requested);
+   if(verified&&event103&&identityStatus==='候補一致')startEvidence156[r.boatNumber]=captured;
    r.runs=verified?splitRuns103(body,layout,event103,requested):[];
    if(!verified)r.runAttributionUnconfirmed119=true;
    tableCandidates.push(r);rowsExamined++;
@@ -407,19 +409,79 @@ if(layout){
  }
 }else for(const row of tb.querySelectorAll('tr')){if(row.querySelector('th'))continue;let r=parseRow(row,heads);if(r){tableCandidates.push(r);rowsExamined++}}if(!tableCandidates.length)continue;tableLog.push({index:ti,count:tableCandidates.length,heads:heads.slice(0,15)});if(tableCandidates.length>=1){for(let x of tableCandidates){if(!found.has(x.boatNumber)||score(x)>score(found.get(x.boatNumber)))found.set(x.boatNumber,x)}}}
 let arr=[...found.values()].sort((a,b)=>a.boatNumber-b.boatNumber);let method='公式HTMLの表構造';if(arr.length!==6){let fallback=parsePlainText(msg);if(fallback.length===6&&arr.length<6){method='公式本文の候補抽出（表の厳密な紐付け未確認）';arr=fallback}}
-return {racers:arr,identityStatus,idEvidence,method,title,rowsExamined,tableLog,deadline123:officialDeadline123(doc,requested,identityStatus),meeting103:event103&&officialTables103.length===1?{start_jst:event103.first,source_url:event103.source_url}:null,bodyPreview:msg.slice(0,4200),htmlPreview:html.slice(0,4200)}}
+return {racers:arr,identityStatus,idEvidence,method,title,rowsExamined,tableLog,startEvidence156,deadline123:officialDeadline123(doc,requested,identityStatus),meeting103:event103&&officialTables103.length===1?{start_jst:event103.first,source_url:event103.source_url}:null,bodyPreview:msg.slice(0,4200),htmlPreview:html.slice(0,4200)}}
 function score(x){return (x.registrationNumber?8:0)+(x.name?5:0)+(x.grade?3:0)+(x.branch?2:0)+(x.national.winRate?2:0)+x.runs.filter(fieldCount119).length}
 function parsePlainText(t){let compact=String(t).replace(/\u3000/g,' ').replace(/\s+/g,' '),res=[];const rx=/(?:^|\D)([3-5]\d{3})\s*\/\s*(A1|A2|B1|B2)\s+([^0-9/]{2,35}?)(?=\s+(?:北海道|青森|岩手|宮城|秋田|山形|福島|茨城|栃木|群馬|埼玉|千葉|東京|神奈川|新潟|富山|石川|福井|山梨|長野|岐阜|静岡|愛知|三重|滋賀|京都|大阪|兵庫|奈良|和歌山|鳥取|島根|岡山|広島|山口|徳島|香川|愛媛|高知|福岡|佐賀|長崎|熊本|大分|宮崎|鹿児島|沖縄)\s*\/|\s+\d{2}歳|\s+F\d|$)/g;
 for(const m of compact.matchAll(rx)){let reg=m[1],g=m[2],name=m[3].trim().replace(/\s+/g,'');if(!res.some(r=>r.registrationNumber===reg)&&name.length>=2&&res.length<6){let x=blank(res.length+1);x.registrationNumber=reg;x.grade=g;x.name=name;x.basicStatus='一部確認';x.raw=m[0];res.push(x)}}return res}
-function makePending(data,html,sourceType,source){pending=data.racers.map(x=>structuredClone(x));snapshot=html;extraction={...data,sourceType,source,targetKey:state.identity.key};for(const x of pending){x.basicSource=state.identity.url;x.runs.forEach(r=>{if(!r.sourceUrl)r.sourceUrl=state.identity.url;})}renderPending();$('sourceSnippet').textContent=sourceType==='HTML'?data.htmlPreview:data.bodyPreview;$('downloadHtml').disabled=sourceType!=='HTML';setLog(`候補 ${pending.length}人 / ${data.method}。表からの候補行 ${data.rowsExamined}件。公式HTMLの対象照合: ${data.identityStatus}。6人を確認して反映してください。`,pending.length===6?'good':'bad')}
-async function fetchRace(){try{if(!state||parseURL($('raceUrl').value.trim()).key!==state.identity.key)setupRace();let relay=new URL($('relayUrl').value.trim()||DEFAULT_RELAY);if(relay.protocol!=='https:'||relay.hostname!==new URL(DEFAULT_RELAY).hostname)throw Error('安全のため、既設のWorker URLだけ使用できます');setLog('公式出走表のHTMLをWorker経由で取得中…');$('fetch').disabled=true;const requested=state.identity;let fetchUrl=relay.origin+relay.pathname+'?url='+encodeURIComponent(requested.url);let response=await fetch(fetchUrl,{mode:'cors',credentials:'omit',cache:'no-store',signal:AbortSignal.timeout(18000)});if(!response.ok)throw Error(`Worker HTTP ${response.status}`);let raw=await response.text(),contentType=response.headers.get('content-type')||'';
+let startRead156=0,startRows156=[];
+function makePending(data,html,sourceType,source){startCleared156=false;pending=data.racers.map(x=>structuredClone(x));snapshot=html;extraction={...data,sourceType,source,targetKey:state.identity.key};for(const x of pending){x.basicSource=state.identity.url;x.runs.forEach(r=>{if(!r.sourceUrl)r.sourceUrl=state.identity.url;})}renderPending();$('sourceSnippet').textContent=sourceType==='HTML'?data.htmlPreview:data.bodyPreview;$('downloadHtml').disabled=sourceType!=='HTML';setLog(`候補 ${pending.length}人 / ${data.method}。表からの候補行 ${data.rowsExamined}件。公式HTMLの対象照合: ${data.identityStatus}。6人を確認して反映してください。`,pending.length===6?'good':'bad')}
+async function fetchRace(){const request156=clearStart156();try{if(!state||parseURL($('raceUrl').value.trim()).key!==state.identity.key)setupRace();let relay=new URL($('relayUrl').value.trim()||DEFAULT_RELAY);if(relay.protocol!=='https:'||relay.hostname!==new URL(DEFAULT_RELAY).hostname)throw Error('安全のため、既設のWorker URLだけ使用できます');setLog('公式出走表のHTMLをWorker経由で取得中…');$('fetch').disabled=true;const requested=state.identity;let fetchUrl=relay.origin+relay.pathname+'?url='+encodeURIComponent(requested.url);let response=await fetch(fetchUrl,{mode:'cors',credentials:'omit',cache:'no-store',signal:AbortSignal.timeout(18000)});if(!response.ok)throw Error(`Worker HTTP ${response.status}`);let raw=await response.text(),contentType=response.headers.get('content-type')||'';
 if(contentType.includes('application/json')||/^\s*\{/.test(raw)){let j;try{j=JSON.parse(raw)}catch{throw Error('WorkerがHTMLではない内容を返しました')}raw=j.html||j.body||j.content||''}
-if(!/<!DOCTYPE|<html|<table|<body/i.test(raw))throw Error('HTMLが取得できませんでした（Worker応答形式を確認）');if(!state||state.identity.key!==requested.key||parseURL($('raceUrl').value.trim()).key!==requested.key){setLog('対象レースが変わったため、取得した候補は反映しません。','bad');return;}let parsed=parseDocument(raw,requested);makePending(parsed,raw,'HTML',{url:requested.url,retrievedAt:now(),type:'Worker経由の公式HTML',relayedVia:relay.origin,pageIdentityStatus:parsed.identityStatus,pageIdentityEvidence:parsed.idEvidence,rawHtmlAvailable:true});renderMeta()}catch(e){setLog('自動取得できません：'+e.message+'。CORS・公式ページ側の制限・Workerの応答を確認するか、HTML貼り付けで試してください。','bad')}finally{$('fetch').disabled=false}}
-function pasteParse(){try{if(!state||parseURL($('raceUrl').value.trim()).key!==state.identity.key)setupRace();let value=$('htmlPaste').value.trim();if(!value)throw Error('HTMLまたは本文が空です');let html=/<html|<table|<body|<!doctype/i.test(value);let data=html?parseDocument(value,state.identity):{racers:parsePlainText(value),identityStatus:'未確認',idEvidence:'本文貼付のためページ同一性未確認',method:'公式本文から登録番号・氏名の候補抽出',rowsExamined:0,bodyPreview:value.slice(0,4200),htmlPreview:''};makePending(data,value,html?'HTML':'TEXT',{url:state.identity.url,retrievedAt:null,type:html?'ユーザー貼付HTML':'ユーザー貼付本文',relayedVia:'',pageIdentityStatus:data.identityStatus,pageIdentityEvidence:data.idEvidence,rawHtmlAvailable:html})}catch(e){setLog(e.message,'bad')}}
-function renderPending(){$('candidate131').hidden=!pending.length;$('reviewHome131').hidden=!state?.racers.some(r=>r.registrationNumber);$('pendingBadge').textContent=`${pending.length}人`;let html=pending.map(r=>{const q=summarizeCandidateRuns119(r,state.identity);return `<article class="boat"><div class="number n${r.boatNumber}">${r.boatNumber}</div><div><div class="side"><b>${esc(r.name||'氏名未解析')}</b><span class="chip ${r.name&&r.registrationNumber?'':'warn'}">${esc(r.basicStatus)}</span></div><small>登録番号: ${esc(r.registrationNumber||'未確認')} ／ 級別: ${esc(r.grade||'未確認')} ／ 支部: ${esc(r.branch||'未確認')} ／ 今節結果候補: ${q.count}走（4項目識別 ${q.full}／開催日照合 ${q.dated}／対象Rより前 ${q.before}）${r.runAttributionUnconfirmed119?' ／ 登録番号を公式リンクと照合できないため走データは未採用':''}</small><details><summary>抽出した元行を見る</summary><pre class="raw">${esc(r.raw||'原文なし')}</pre></details></div></article>`;}).join('');$('pendingList').innerHTML=html||'<p>候補なし。公式HTMLの表構造やWorkerの応答を確認してください。</p>';$('apply').textContent=state&&sameRoster124(state.racers,pending)?'既存記録を残して公式情報を更新':'候補を6選手に反映（要確認）';$('apply').disabled=pending.length!==6||new Set(pending.map(x=>x.registrationNumber)).size!==6||pending.some(x=>!x.registrationNumber||!x.name)||new Set(pending.map(x=>x.boatNumber)).size!==6}
+if(!/<!DOCTYPE|<html|<table|<body/i.test(raw))throw Error('HTMLが取得できませんでした（Worker応答形式を確認）');if(request156!==startRead156)return;if(!state||state.identity.key!==requested.key||parseURL($('raceUrl').value.trim()).key!==requested.key){setLog('対象レースが変わったため、取得した候補は反映しません。','bad');return;}let parsed=parseDocument(raw,requested);makePending(parsed,raw,'HTML',{url:requested.url,retrievedAt:now(),type:'Worker経由の公式HTML',relayedVia:relay.origin,pageIdentityStatus:parsed.identityStatus,pageIdentityEvidence:parsed.idEvidence,rawHtmlAvailable:true});renderMeta()}catch(e){setLog('自動取得できません：'+e.message+'。CORS・公式ページ側の制限・Workerの応答を確認するか、HTML貼り付けで試してください。','bad')}finally{$('fetch').disabled=false}}
+function pasteParse(){clearStart156();try{if(!state||parseURL($('raceUrl').value.trim()).key!==state.identity.key)setupRace();let value=$('htmlPaste').value.trim();if(!value)throw Error('HTMLまたは本文が空です');let html=/<html|<table|<body|<!doctype/i.test(value);let data=html?parseDocument(value,state.identity):{racers:parsePlainText(value),identityStatus:'未確認',idEvidence:'本文貼付のためページ同一性未確認',method:'公式本文から登録番号・氏名の候補抽出',rowsExamined:0,bodyPreview:value.slice(0,4200),htmlPreview:''};makePending(data,value,html?'HTML':'TEXT',{url:state.identity.url,retrievedAt:null,type:html?'ユーザー貼付HTML':'ユーザー貼付本文',relayedVia:'',pageIdentityStatus:data.identityStatus,pageIdentityEvidence:data.idEvidence,rawHtmlAvailable:html})}catch(e){setLog(e.message,'bad')}}
+function renderPending(){$('candidate131').hidden=!pending.length;$('reviewHome131').hidden=!state?.racers.some(r=>r.registrationNumber);$('pendingBadge').textContent=`${pending.length}人`;let html=pending.map(r=>{const q=summarizeCandidateRuns119(r,state.identity);return `<article class="boat"><div class="number n${r.boatNumber}">${r.boatNumber}</div><div><div class="side"><b>${esc(r.name||'氏名未解析')}</b><span class="chip ${r.name&&r.registrationNumber?'':'warn'}">${esc(r.basicStatus)}</span></div><small>登録番号: ${esc(r.registrationNumber||'未確認')} ／ 級別: ${esc(r.grade||'未確認')} ／ 支部: ${esc(r.branch||'未確認')} ／ 今節結果候補: ${q.count}走（4項目識別 ${q.full}／開催日照合 ${q.dated}／対象Rより前 ${q.before}）${r.runAttributionUnconfirmed119?' ／ 登録番号を公式リンクと照合できないため走データは未採用':''}</small><details><summary>抽出した元行を見る</summary><pre class="raw">${esc(r.raw||'原文なし')}</pre></details></div></article>`;}).join('');$('pendingList').innerHTML=html||'<p>候補なし。公式HTMLの表構造やWorkerの応答を確認してください。</p>';$('apply').textContent=state&&sameRoster124(state.racers,pending)?'既存記録を残して公式情報を更新':'候補を6選手に反映（要確認）';$('apply').disabled=pending.length!==6||new Set(pending.map(x=>x.registrationNumber)).size!==6||pending.some(x=>!x.registrationNumber||!x.name)||new Set(pending.map(x=>x.boatNumber)).size!==6;renderStart156()}
 function sameRoster124(old,next){
  const valid=list=>Array.isArray(list)&&list.length===6&&new Set(list.map(r=>String(r?.registrationNumber??''))).size===6&&list.every((r,i)=>r.boatNumber===i+1&&/^[1-9]\d{3}$/.test(String(r.registrationNumber)));
  return valid(old)&&valid(next)&&old.every((r,i)=>String(r.registrationNumber)===String(next[i].registrationNumber));
+}
+const startLabels156={avgST:'平均ST',f:'F数',l:'L数'};
+let startCleared156=false;
+function clearStart156(){
+ startCleared156=true;startRows156=[];
+ $('startCompare156').hidden=true;$('startCompare156').open=false;
+ $('startCompareRows156').replaceChildren();$('startApply156').disabled=true;
+ return ++startRead156;
+}
+function sourceReady156(){
+ try{return !startCleared156&&!!state&&parseURL($('raceUrl').value.trim()).key===extraction.targetKey&&
+   state.identity.key===extraction.targetKey&&extraction.sourceType==='HTML'&&extraction.identityStatus==='候補一致'&&
+   Object.keys(extraction.startEvidence156??{}).length===6&&sameRoster124(state.racers,pending);}
+ catch{return false;}
+}
+function startDiff156(){
+ if(!sourceReady156())return [];
+ const rows=[];
+ for(const r of state.racers)for(const field of Object.keys(startLabels156)){
+  const raw=r[field],old=typeof raw==='string'||typeof raw==='number'?String(raw).trim():'',next=extraction.startEvidence156[r.boatNumber]?.[field]??'';
+  if(!next||old&&Number(old)===Number(next))continue;
+  rows.push({boat:r.boatNumber,field,old,next,name:String(r.name||''),registration:String(r.registrationNumber)});
+ }
+ return rows;
+}
+function renderStart156(){
+ const box=$('startCompare156'),list=$('startCompareRows156');
+ startRows156=startDiff156();box.hidden=!startRows156.length;
+ $('startApply156').disabled=true;list.replaceChildren();
+ if(box.hidden){box.open=false;return;}
+ $('startCompareSummary156').textContent='保存済みの平均ST・F/Lと比較（違い '+startRows156.length+'件）';
+ const link=document.createElement('a');link.href=state.identity.url;link.target='_blank';link.rel='noopener noreferrer';link.textContent='公式出走表を開く';
+ $('startCompareSource156').replaceChildren(link);
+ startRows156.forEach((item,i)=>{
+  const label=document.createElement('label'),check=document.createElement('input');
+  check.type='checkbox';check.dataset.startChoice156=String(i);
+  label.style.display='block';label.style.padding='.35rem 0';
+  label.append(check,document.createTextNode(' '+item.boat+'号艇 '+item.name+'（'+item.registration+'） '+startLabels156[item.field]+'：保存 '+(item.old||'未確認')+' → 公式候補 '+item.next));
+  list.append(label);
+ });
+}
+function chosenStart156(){
+ return [...$('startCompareRows156').querySelectorAll('[data-start-choice156]:checked')].map(input=>startRows156[+input.dataset.startChoice156]).filter(Boolean);
+}
+function applyStart156(){
+ const selected=chosenStart156(),fresh=startDiff156();
+ if(!selected.length||!state)return;
+ const current=getSaved(state),stable=x=>JSON.stringify({...x,audit:null});
+ if(!current||stable(current)!==stable(state)||selected.some(x=>!fresh.some(y=>
+    x.boat===y.boat&&x.field===y.field&&x.old===y.old&&x.next===y.next&&x.registration===y.registration))){
+  renderStart156();setLog('保存値か対象レースが変わりました。保存済みレースを開き直し、公式出走表と再比較してください。','bad');return;
+ }
+ const previous=state;state=structuredClone(state);state.appVersion=V;
+ for(const x of selected){
+  const r=state.racers[x.boat-1];r[x.field]=x.next;
+  r.basicManualChecked=false;r.basicVerifiedAt='';r.basicStatus='一部確認';
+ }
+ if(!save()){state=previous;return;}
+ renderAll();setLog('選んだ '+selected.length+'件を修正しました。その艇の基本情報は再確認してください。他の入力は変更していません。','good');
 }
 function refreshSameRace124(saved,candidates,trace){
  const race=saved.identity,day=iso103(race.date),meeting=trace.meeting103;
@@ -1977,19 +2039,19 @@ async function fileHtml109(file,kind){
 }
 
 let cardFileRead109=0;
-$('raceUrl').addEventListener('input',()=>{++cardFileRead109;});
+$('raceUrl').addEventListener('input',()=>{++cardFileRead109;clearStart156();});
 $('raceHtmlFile109').onchange=async e=>{
  const input=e.currentTarget,file=input.files?.[0];input.value='';if(!file)return;
- const seq=++cardFileRead109;
+ const seq=++cardFileRead109,request156=clearStart156();
  try{
   const target=setupRace().identity;
-  const active=()=>seq===cardFileRead109&&state?.identity?.key===target.key&&$('raceUrl').value.trim()===targetInput;
+  const active=()=>seq===cardFileRead109&&request156===startRead156&&state?.identity?.key===target.key&&$('raceUrl').value.trim()===targetInput;
   const targetInput=$('raceUrl').value.trim();
   const value=await fileHtml109(file,'racelist');if(!active())return;
   const data=parseDocument(value,target);
   if(data.identityStatus!=='候補一致')throw Error('公式出走表の日付・場・Rの一致を確認できません。');
   makePending(data,value,'HTML',{url:target.url,retrievedAt:null,type:'ユーザー取込公式出走表',relayedVia:'',pageIdentityStatus:data.identityStatus,pageIdentityEvidence:data.idEvidence,rawHtmlAvailable:true});
- }catch(e){if(seq===cardFileRead109)setLog(e.message,'bad');}
+ }catch(e){if(seq===cardFileRead109&&request156===startRead156)setLog(e.message,'bad');}
 };
 
 function registrationFromBack3106(html){
@@ -3690,6 +3752,8 @@ for(const b of document.querySelectorAll('button[data-page]'))b.addEventListener
 $('fetch').onclick=async()=>{try{parseURL($('raceUrl').value.trim());}catch(e){setLog(e.message,'bad');$('raceUrl').focus();return;}await fetchRace();if($('fetchLog').textContent.startsWith('自動取得できません'))$('fallback131').open=true;};
 $('raceUrl').addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.isComposing&&!$('fetch').disabled){e.preventDefault();$('fetch').click();}});$('officialOpen').onclick=()=>{try{window.open(parseURL($('raceUrl').value.trim()).url,'_blank','noopener,noreferrer')}catch(e){setLog(e.message,'bad')}};
 $('pasteParse').onclick=pasteParse;$('clearPaste').onclick=()=>{$('htmlPaste').value=''};$('showSource').onclick=()=>{$('sourceDetails').open=true;$('sourceDetails').scrollIntoView({block:'center',behavior:'smooth'})};$('downloadHtml').onclick=()=>{if(snapshot)saveBlob(snapshot,`official_racelist_${state?.identity.key||'unknown'}.html`,'text/html;charset=utf-8')};$('apply').onclick=applyPending;
+$('startCompareRows156').addEventListener('change',()=>{$('startApply156').disabled=!chosenStart156().length});
+$('startApply156').onclick=applyStart156;
 $('deadline').onchange=e=>{if(!state)return;state.deadline=e.target.value;save();renderAudit()};$('published').onchange=e=>{if(!state)return;state.publishedAt=e.target.value;save();renderAudit()};$('refreshSaved').onclick=savedList;
 $('runAudit').onclick=renderAudit;$('saveLocal').onclick=()=>{if(state){save();renderAudit();alert('この端末に保存しました')}else alert('先にレースを選択してください')};$('saveJson').onclick=jsonFile;$('copyJson').onclick=async()=>{if(!state)return alert('先にレースを選択してください');const s=JSON.stringify(exporter(),null,2);try{await navigator.clipboard.writeText(s);alert('JSONをコピーしました')}catch{const x=$('jsonPreview');x.value=s;x.select();alert('クリップボードへ直接コピーできないため、JSON欄を選択しました。長押しでコピーしてください。')}};$('importJson').onchange=e=>importJSON(e.target.files?.[0]);
 document.addEventListener('change',onDataChange);document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.add){if(!state)return;state.racers[+b.dataset.add-1].runs.push(newRun());save();renderSession();renderAudit()}if(b.dataset.delete){let [n,j]=b.dataset.delete.split(':');if(confirm(`${n}号艇 ${+j+1}走目を削除しますか？`)){state.racers[+n-1].runs.splice(+j,1);save();renderSession();renderAudit()}}if(b.dataset.load){try{let d=JSON.parse(localStorage.getItem(b.dataset.load));if(d?.schema!==SCHEMA)return;state=d;pending=[];snapshot='';extraction={};$('raceUrl').value=state.identity.url;$('deadline').value=state.deadline||'';$('published').value=state.publishedAt||'';renderAll();changePage('collect');setLog('保存データを読み込みました。元の保存内容を自動で上書きしていません。','good')}catch(e){alert(e.message)}}});
