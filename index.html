@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101b2d">
-<title>競艇・選手情報／今節成績調査 v1.0.45</title>
+<title>競艇・選手情報／今節成績調査 v1.0.46</title>
 <style>
 :root{color-scheme:dark;--bg:#0d1626;--panel:#17263b;--soft:#20354e;--line:#344b69;--fg:#eef5ff;--muted:#b9c9dd;--accent:#71bdfa;--warn:#ffd07a;--danger:#ff9b9b;--ok:#8adcb8}*{box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:system-ui,-apple-system,'Noto Sans JP',sans-serif;background:var(--bg);color:var(--fg);margin:0;line-height:1.5}header{background:#13253b;border-bottom:1px solid var(--line);padding:18px max(14px,calc((100% - 1100px)/2))}header h1{font-size:1.18rem;margin:0}header p{margin:5px 0 0;color:var(--muted);font-size:.84rem}main{max-width:1100px;padding:14px;margin:auto}nav{display:flex;position:sticky;top:0;z-index:10;gap:5px;background:var(--bg);padding:7px 0 11px;overflow-x:auto}button,.filelabel{background:#284b70;border:1px solid #52779d;color:white;padding:11px 14px;border-radius:9px;font:600 .9rem system-ui;cursor:pointer;min-height:43px}button.primary{background:#096cae;border-color:#429bda}button.ghost{background:#263447}button.danger{background:#63394d;border-color:#95677b}button:disabled{opacity:.5;cursor:not-allowed}nav button{white-space:nowrap;min-height:40px}nav button.on{background:#0e70b5;border-color:#75b9f2}.panel{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:15px;margin-bottom:14px}.page{display:none}.page.on{display:block}h2{font-size:1.04rem;margin:0 0 9px}h3{font-size:.97rem;margin:13px 0 7px}p{margin:6px 0;color:var(--muted)}label{font-size:.85rem;color:#d5e2f4;display:block;margin-bottom:4px}input,select,textarea{background:#0e1b2d;border:1px solid #58718e;color:var(--fg);border-radius:8px;padding:10px;font:inherit;width:100%;min-width:0}textarea{min-height:90px;resize:vertical}input[type=checkbox]{width:auto;min-height:16px;accent-color:#55afef}input[type=file]{padding:7px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}.row{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:10px}.row>*{max-width:100%}.muted,small{color:var(--muted)}.hint{border-left:3px solid var(--warn);padding:9px 12px;background:#302c2d;border-radius:6px;margin:9px 0;font-size:.88rem}.hint.good{border-color:var(--ok);background:#17312e}.hint.bad{border-color:var(--danger);background:#382932}.statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin-bottom:12px}.stat{border:1px solid var(--line);padding:11px;border-radius:9px;background:#112039}.stat b{font-size:1.28rem;display:block}.chip{display:inline-block;background:#324a66;border:1px solid #607a98;padding:2px 8px;border-radius:30px;font-size:.75rem;color:#e7f1ff}.chip.warn{background:#533e27;border-color:#9e743d}.chip.ok{background:#204936;border-color:#4c9471}.chip.bad{background:#50333e;border-color:#aa5269}.boat{display:grid;grid-template-columns:45px minmax(0,1fr);gap:10px;align-items:start;border:1px solid var(--line);background:#15253c;padding:12px;border-radius:10px;margin:10px 0}.number{width:42px;height:42px;border-radius:10px;display:grid;place-items:center;font-weight:900;font-size:1.3rem;border:2px solid #8399ad}.n1{background:#fff;color:#151515}.n2{background:#1c1c1c;color:white}.n3{background:#d73b4f;color:#fff}.n4{background:#2767d0;color:#fff}.n5{background:#f2d943;color:#151515}.n6{background:#279b6c;color:#fff}.boat h3{margin:0 0 6px}.fieldgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}.fieldgrid .long{grid-column:span 2}.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:8px;margin:8px 0}table{width:100%;border-collapse:collapse;font-size:.88rem;white-space:nowrap}th,td{border-bottom:1px solid var(--line);padding:9px;text-align:left;vertical-align:top}th{background:#263c58}td input,td select{min-width:85px;max-width:150px}.session td:nth-child(1){position:sticky;left:0;background:#1a2b43;z-index:1}.session th:nth-child(1){position:sticky;left:0;z-index:2}.auditlist{padding-left:22px}.auditlist li{margin:6px 0}.raw{white-space:pre-wrap;word-break:break-all;font-size:.76rem;max-height:170px;overflow:auto;background:#0b192b;border:1px solid var(--line);padding:7px;border-radius:6px}details{margin:8px 0}details summary{cursor:pointer;color:#aad9fd}a{color:#a6d9ff}footer{max-width:1100px;margin:auto;padding:16px;color:var(--muted);font-size:.79rem}.bar{height:6px;background:#0a1422;border-radius:5px;overflow:hidden}.fill{background:#59acd8;height:100%}.log{font-size:.83rem;white-space:pre-wrap}.side{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:5px}.hidden{display:none!important}@media(max-width:500px){main{padding:9px}.panel{padding:11px}input,select,textarea{font-size:16px}.fieldgrid .long{grid-column:auto}button{flex:1}.boat{grid-template-columns:36px minmax(0,1fr);gap:7px}.number{height:36px;width:36px;font-size:1rem}}
 /* Everyday workflow, with all original controls available in disclosures. */
@@ -25,10 +25,10 @@ nav.simple131 button{font-size:clamp(.81rem,2.6vw,1.03rem);min-width:0;white-spa
 #reviewHome131[hidden],#candidate131[hidden],#fetchLog[hidden],#raceInfo[hidden]{display:none}
 #pastSimple131 input{max-width:100%}
 </style></head>
-<body><header><h1>競艇・選手情報／今節成績調査 <span class="chip">v1.0.45</span></h1><p>出走表・今節成績・過去3節を1つにまとめる</p></header>
+<body><header><h1>競艇・選手情報／今節成績調査 <span class="chip">v1.0.46</span></h1><p>出走表・今節成績・過去3節を1つにまとめる</p></header>
 <main>
 
-<nav class="simple131" aria-label="調査の手順"><button class="on" data-page="collect" aria-current="step">1 出走表</button><button data-page="past">2 過去3節</button><button data-page="audit">3 確認・出力</button></nav>
+<nav class="simple131" aria-label="調査の手順"><button class="on" data-page="collect" aria-current="step">1 出走表</button><button data-page="past">2 過去3節</button><button data-page="course">コース別</button><button data-page="audit">3 確認・出力</button></nav>
 <p id="raceInfo" class="muted" aria-live="polite" hidden></p>
 <div class="notice131"><div id="fetchLog" class="hint" role="status" hidden></div></div>
 <section id="page-collect" class="page on">
@@ -43,6 +43,17 @@ nav.simple131 button{font-size:clamp(.81rem,2.6vw,1.03rem);min-width:0;white-spa
 </section>
 <section id="page-racers" class="page"><div class="panel"><h2>選手6名を確認</h2><div class="flow131"><button data-page="session">今節成績を確認</button><button data-page="past" class="primary">過去3節へ</button></div><p>自動取得は「取得済み」扱い。各艇の出典と原資料を確認後、「照合済み」を選択してください。数値の欠損を推測で埋めません。</p><div id="racersList"><p>先にURLを解析してください。</p></div></div></section>
 <section id="page-session" class="page"><div class="panel"><h2>今節成績</h2><div class="flow131"><button data-page="racers">選手6名に戻る</button><button data-page="past" class="primary">過去3節へ</button></div><p>公式表でR・実進入・ST・着順を読み取ります。開催日タブと個別結果リンクが一致した場合だけ日付を入れ、確認できない日付は空欄にします。枠番と実進入は別です。</p><div id="sessionList"><p>先にURLを解析してください。</p></div></div></section>
+<section id="page-course" class="page"><div class="panel">
+<h2>個人コース別成績</h2>
+<p>公式選手プロフィールの成績（実際に入ったコース別・場の指定なし）です。対象レースの枠番、当地成績、今節成績とは別です。</p>
+<ul id="courseLinks146"></ul><p class="muted">リンク先を開いてページをHTMLで保存し、まとめて選ぶと、登録番号で6選手に振り分けます。</p>
+<label for="courseFiles146">公式「コース別成績」のHTML／Webアーカイブ（最大6件）</label>
+<input id="courseFiles146" type="file" multiple accept=".html,.htm,.webarchive,text/html,application/x-webarchive" disabled>
+<p id="courseStatus146" role="status"></p>
+<details id="courseIssues146" hidden><summary>要確認のファイルと理由</summary><ul id="courseIssueRows146"></ul></details>
+<div id="courseRows146"></div>
+<p class="muted">集計期間・母数・個別着順率が見つからないときは未確認のままです。※は公式グラフの表示値（丸めあり）。表示されない着順率は3連対率から推定せず、後日取得した集計は締切前の値にしません。保存資料は外部送信しません。</p>
+</div></section>
 <section id="page-past" class="page">
 <div class="panel"><h2>過去3節</h2><p>出走表で確認した選手の、今節より前の直近3節を読み込みます。</p><p id="pastWindow139" class="muted"></p>
 <div id="pastSimple131" class="hint"><p id="pastEmpty131" class="bad" role="status" hidden>先に「1 出走表」で選手を読み込んでください。</p>
@@ -158,10 +169,10 @@ nav.simple131 button{font-size:clamp(.81rem,2.6vw,1.03rem);min-width:0;white-spa
 <p id="combinedCopyStatus117" role="status"></p><div id="combinedCopyFallback117" hidden><label for="combinedCopyText117">コピー用の統合JSON</label><textarea id="combinedCopyText117" rows="6" readonly></textarea></div></div><details class="panel advanced131"><summary>監査の詳細・端末への保存</summary><div class="detail131"><div class="statgrid" id="stats"></div><div id="cutoffWarning" class="hint">締切時刻を確認してください。</div><div class="row"><button id="runAudit" class="primary">全項目を再監査</button><button id="saveLocal">端末へ保存</button></div><h3>不足・矛盾の一覧</h3><ol id="issues" class="auditlist"></ol></div></details>
 <details class="panel advanced131"><summary>今節成績だけを出力</summary><div class="detail131"><p>開催日とRで順序を照合します。対象R以降と日付・R不明の走は除外します。締切前に掲載済みだったかは未確認のため、出力は参考用です。</p><p id="researchStatus101" role="status">レースを選んでください。</p><div class="row"><button class="primary" id="saveResearch101" disabled>要約室用JSONを保存</button></div></div></details>
 <details class="panel advanced131"><summary>編集用バックアップ・読み込み</summary><div class="detail131"><p>対象R以降や未確認の記録を含む場合があります。要約室には上の参考用JSONを使ってください。</p><p>schema: <code>boat-racer-session-audit/1.0</code>。出典・取得時刻・監査状態・事後情報リスクを一緒に出力します。</p><div class="row"><button id="copyJson" class="primary">バックアップをコピー</button><button id="saveJson">バックアップを保存</button><label class="filelabel" for="importJson">JSONインポート</label><input class="hidden" id="importJson" type="file" accept="application/json,.json"></div><p>JSONインポート時、同じレースの保存データが存在する場合は上書きせず中止します。</p><label for="jsonPreview">JSONプレビュー</label><textarea id="jsonPreview" readonly style="min-height:250px;font:12px ui-monospace,monospace"></textarea></div></details></section>
-</main><footer>v1.0.45 / 端末内localStorage / 公式サイトとWorkerの利用条件・負荷に配慮 / APIキー不要 / 自動抽出≠原資料照合済 / 買い目やランク評価は実施しません</footer>
+</main><footer>v1.0.46 / 端末内localStorage / 公式サイトとWorkerの利用条件・負荷に配慮 / APIキー不要 / 自動抽出≠原資料照合済 / 買い目やランク評価は実施しません</footer>
 <script>
 (()=>{'use strict';
-const V='1.0.45', SCHEMA='boat-racer-session-audit/1.0', PREFIX='boat_racer_session_v1_', DEFAULT_RELAY='https://boat-surface-relay.yuuki20130216.workers.dev/';
+const V='1.0.46', SCHEMA='boat-racer-session-audit/1.0', PREFIX='boat_racer_session_v1_', DEFAULT_RELAY='https://boat-surface-relay.yuuki20130216.workers.dev/';
 const VENUES={'01':'桐生','02':'戸田','03':'江戸川','04':'平和島','05':'多摩川','06':'浜名湖','07':'蒲郡','08':'常滑','09':'津','10':'三国','11':'びわこ','12':'住之江','13':'尼崎','14':'鳴門','15':'丸亀','16':'児島','17':'宮島','18':'徳山','19':'下関','20':'若松','21':'芦屋','22':'福岡','23':'唐津','24':'大村'};
 const BRANCHES=['北海道','青森','岩手','宮城','秋田','山形','福島','茨城','栃木','群馬','埼玉','千葉','東京','神奈川','新潟','富山','石川','福井','山梨','長野','岐阜','静岡','愛知','三重','滋賀','京都','大阪','兵庫','奈良','和歌山','鳥取','島根','岡山','広島','山口','徳島','香川','愛媛','高知','福岡','佐賀','長崎','熊本','大分','宮崎','鹿児島','沖縄'];
 const $=id=>document.getElementById(id), esc=s=>String(s??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
@@ -893,7 +904,7 @@ function renderPast102(current){
  const tpl=template102(current),out=outputPast104(current);
  renderSupplement142(current,out);renderShortage143(current);
  $('pastFile102').disabled=$('pastTemplate102').disabled=!tpl;
- renderHandoff117(out);
+ renderHandoff117(out);renderIndividualCourse146(current);
  $('pastStatus102').textContent=pastNote102||(tpl?'過去3節の資料は未読込。ひな形を使って用意できます。':'対象レースを選び、6選手の登録番号を確認してください。');
  $('pastStatus102').className='hint '+(pastNote102.startsWith('要確認')?'bad':'');
  $('combinedStatus102').textContent=out?out.race_id+' ／ 今節 '+out.current_session.data.session_audit.earlier+'走 ／ 過去3節 '+out.past_three.meeting_count+'節（最大18節）':'対象URLを確認してください。';
@@ -948,6 +959,7 @@ function handoffSummary117(out){
   '今節：対象Rより前の記録 '+n.currentRacers+'/6艇・'+n.currentRuns+'走。原資料未照合 '+n.currentUnverified+'走、実進入・ST・着順・出典の不足 '+n.currentMissing+'走。今節全走の網羅性は未確認。日付・R不明 '+(audit.date_unconfirmed+audit.race_unconfirmed)+'走、対象R以降 '+audit.target_or_later+'走は出力しません。',
   '過去3節：開催資料 '+n.pastRacers+'/6艇・'+n.pastMeetings+'節（最大18）／'+n.pastRuns+'走。実進入・ST・着順・出典の不足 '+n.pastMissing+'走。直近3節・全走の網羅性は未確認。'
  ];
+ if(out.individual_course_performance)lines.push('個人コース別：場の指定なしの参考資料 '+out.individual_course_performance.racers.length+'/6艇。集計期間と締切前掲載は未確認です。');
  const previousSource=p.official_back3_candidates?.sources?.length?
   '過去3節の公式資料：'+p.official_back3_candidates.sources.length+'艇分（読込時刻は資料別に記録）。':
   p.meeting_count?'過去3節の読込資料の取得時刻：'+jstLabel117(p.retrieved_at_jst)+'。':'過去3節の開催資料は未確認。';
@@ -1314,8 +1326,8 @@ function renderHandoffMessage140(current){
 }
 function makeHandoffMessage140(bundle,filename){
  const id=bundle.race_identity;
- const labels={athlete:'選手（今節・過去3節）',motor:'モーター（展示は記録がある場合）',weather:'気象・水面',odds:'オッズ'};
  const has=bundle.research_by_source,checks=bundle.optional_source_checks;
+ const labels={athlete:has.athlete?.individual_course_performance?'選手（今節・過去3節・個人コース別の参考値）':'選手（今節・過去3節）',motor:'モーター（展示は記録がある場合）',weather:'気象・水面',odds:'オッズ'};
  const included=Object.keys(labels).filter(k=>Object.hasOwn(has,k)).map(k=>labels[k]);
  const missing=bundle.missing_sources.map(k=>labels[k]+(checks[k]?.reason?'（'+checks[k].reason+'）':'（未追加）'));
  return [
@@ -1864,7 +1876,7 @@ function unpackSafari109(buffer){
  if(!['text/html','application/xhtml+xml'].includes(mime))throw Error('Webアーカイブのメイン文書がHTMLではありません。');
  const source=new URL(str(field(main,'WebResourceURL'),2048));
  if(source.origin!=='https://www.boatrace.jp'&&source.origin!=='https://boatrace.jp')throw Error('BOAT RACE公式ページのWebアーカイブを選んでください。');
- if(source.username||source.password||!/^\/owpc\/pc\/(?:race\/(?:racelist|raceresult)|data\/racersearch\/back3)$/.test(source.pathname))throw Error('対応する公式の出走表・過去3節・個別結果ページを保存してください。');
+ if(source.username||source.password||!/^\/owpc\/pc\/(?:race\/(?:racelist|raceresult)|data\/racersearch\/(?:back3|course))$/.test(source.pathname))throw Error('対応する公式の出走表・過去3節・個別結果ページを保存してください。');
  const encId=field(main,'WebResourceTextEncodingName',false),enc=encId===null?'utf-8':str(encId,64)||'utf-8';
  const {kind,n,p}=head(field(main,'WebResourceData'));
  if(kind!==4||n<1||n>officialHtmlLimit109||p+n>offsets)throw Error('Webアーカイブ中のHTMLが空か、2 MBを超えています。');
@@ -1876,7 +1888,10 @@ function verifyArchive109(archive,kind){
  const {html,source}=archive,route=source.pathname.split('/').at(-1);
  if(kind&&route!==kind)throw Error('選んだ公式ページの種類が、この欄と異なります。');
  const doc=sourceDoc109(html);
- if(route==='back3'){
+ if(route==='course'){
+  const id=parseCourseLink146(source.href);
+  if(!id||id.registration_number!==courseDocId146(doc))throw Error('保存URLとコース別成績の登録番号が一致しません。');
+ }else if(route==='back3'){
   const reg=source.searchParams.getAll('toban');
   if(reg.length!==1||reg[0]!==registrationFromBack3106(html))throw Error('保存URLと本文の登録番号が一致しません。');
  }else{
@@ -2957,9 +2972,235 @@ $('supplementFile142').onchange=async e=>{
 };
 $('supplementOff142').onclick=()=>{++supplementSeq142;clearSupplementResult144();supplement142=null;supplementNotice142='補足JSONを出力から外しました。公式候補は変更していません。';renderResearch101();};
 
+const coursePath146='/owpc/pc/data/racersearch/course';
+const courseFields146=['first_place_rate_pct','second_place_rate_pct','third_place_rate_pct','top3_rate_pct','average_st','sample_n'];
+const courseLabels146={first_place_rate_pct:'1着率',second_place_rate_pct:'2着率',third_place_rate_pct:'3着率',top3_rate_pct:'3連対率',average_st:'平均ST',sample_n:'母数'};
+const courseBlank146=course=>Object.fromEntries([['course',course],...courseFields146.map(key=>[key,null])]);
+const courseUrl146=reg=>'https://www.boatrace.jp'+coursePath146+'?toban='+reg;
+function parseCourseLink146(raw){
+ try{
+  const u=new URL(raw,'https://www.boatrace.jp');
+  if(!['https://www.boatrace.jp','https://boatrace.jp'].includes(u.origin)||u.pathname!==coursePath146||u.username||u.password||u.hash||[...u.searchParams].length!==1)return null;
+  const reg=u.searchParams.get('toban');
+  return /^\d{4}$/.test(reg||'')?{registration_number:reg,url:courseUrl146(reg)}:null;
+ }catch{return null;}
+}
+function courseDocId146(doc){
+ const regNodes=[...doc.querySelectorAll('dt')].filter(x=>norm103(x.textContent)==='登録番号');
+ const reg=regNodes.length===1&&regNodes[0].nextElementSibling?.tagName==='DD'?reg102(norm103(regNodes[0].nextElementSibling.textContent)):null;
+ if(!reg)throw Error('公式本文の登録番号を特定できません。');
+ if(![...doc.querySelectorAll('h1,h2,h3')].some(h=>/[（(]コース別成績[）)]/.test(norm103(h.textContent))))throw Error('公式の個人「コース別成績」ページではありません。');
+ const links=[...doc.querySelectorAll('a[href],link[rel=canonical][href]')].map(x=>parseCourseLink146(x.getAttribute('href'))).filter(Boolean);
+ if(!links.length||links.some(l=>l.registration_number!==reg))throw Error('公式ページリンクと本文の登録番号が一致しません。');
+ return reg;
+}
+function strictCourseValue146(key,raw){
+ const t=norm103(raw);
+ if(!t||/^(?:-|–|—|－|なし|未確認)$/.test(t))return null;
+ if(key==='sample_n'){const n=t.match(/^(0|[1-9]\d{0,5})(?:走)?$/);return n?Number(n[1]):null;}
+ if(key==='average_st')return /^0?\.\d{1,3}$|^0$|^1(?:\.0{1,3})?$/.test(t)?Number(t):null;
+ const v=t.match(/^(\d{1,3}(?:\.\d{1,3})?)%$/);
+ return v&&Number(v[1])<=100?Number(v[1]):null;
+}
+function courseTableName146(table){
+ if(table.caption)return norm103(table.caption.textContent);
+ const first=table.tBodies[0]?.rows[0];
+ if(first?.cells.length===1&&first.cells[0].tagName==='TH'){
+  const title=norm103(first.cells[0].textContent);
+  if(/^コース別/.test(title))return title;
+ }
+ if(table.tHead){
+  const n=norm103(table.tHead.textContent);
+  if(/コース別/.test(n))return n;
+ }
+ const prev=table.previousElementSibling;
+ if(prev&&/^コース別[^。]{1,60}$/.test(norm103(prev.textContent)))return norm103(prev.textContent);
+ const parent=table.parentElement;
+ if(parent&&parent.querySelectorAll('table').length===1){
+  const prev=parent.previousElementSibling;
+  if(prev&&/^コース別[^。]{1,60}$/.test(norm103(prev.textContent)))return norm103(prev.textContent);
+ }
+ return '';
+}
+// The official segmented bar uses absolute percent widths outside a 100%-filled
+// inner color segment. Totals are printed separately and rounded independently.
+function officialCourseChart146(table,cell,total){
+ if(total==null)return {};
+ const legend=[...table.querySelectorAll('ul.state6_colorLists')];
+ if(legend.length!==1)return {};
+ const lis=[...legend[0].children];
+ if(lis.length!==3||[1,2,3].some(i=>lis.filter(x=>x.matches('li.is-progressColor'+i)&&norm103(x.textContent)===('：'+i+'着率').normalize('NFKC')).length!==1))return {};
+ const bars=[...cell.querySelectorAll('.table1_progress2Bar')];
+ if(bars.length!==1)return {};
+ const values={},seen=new Set();
+ for(const outer of bars[0].children){
+  if(!outer.matches('span.is-progress')||outer.children.length!==1)return {};
+  const segment=outer.firstElementChild;
+  const ranks=[1,2,3].filter(i=>segment.matches('span.is-progress'+i));
+  if(ranks.length!==1||seen.has(ranks[0])||segment.style.width!=='100%')return {};
+  seen.add(ranks[0]);
+  const value=strictCourseValue146('top3_rate_pct',outer.style.width);
+  if(value==null)return {};
+  values[courseFields146[ranks[0]-1]]=value;
+ }
+ const sum=Object.values(values).reduce((a,b)=>a+b,0);
+ // Never infer an omitted color from the total. Reject non-percent charts
+ // or partial charts whose known labels can't corroborate the printed total.
+ return seen.size&&Math.abs(sum-total)<=0.20001?values:{};
+}
+function parseCourse146(html,asOf=readAt105()){
+ if(typeof html!=='string'||!html.trim()||html.length>officialHtmlLimit109)throw Error('2 MB以下の公式HTMLを選んでください。');
+ const doc=sourceDoc109(html),reg=courseDocId146(doc);
+ const records=Array.from({length:6},(_,i)=>courseBlank146(i+1));
+ const known=new Set(),disagreements=new Set(),chartSources=new Map();
+ const put=(r,key,value)=>{
+  if(value==null||disagreements.has(r.course+'/'+key))return;
+  const tag=r.course+'/'+key;
+  if(r[key]!=null&&r[key]!==value){r[key]=null;disagreements.add(tag);return;}
+  r[key]=value;known.add(tag);
+ };
+ function courseNumber(raw){const m=norm103(raw).match(/^([1-6])(?:コース)?$/);return m?Number(m[1]):null;}
+ for(const table of doc.querySelectorAll('table')){
+  const name=courseTableName146(table);
+  const kind=/^コース別3連対率/.test(name)?'top3_rate_pct':/^コース別平均スタートタイミング/.test(name)?'average_st':null;
+  const rows=[...table.tBodies].flatMap(b=>[...b.rows]);
+  const tableHeaders=[...table.tHead?.rows||[]].map(row=>[...row.cells].map(c=>norm103(c.textContent)));
+  const firstBody=[...(rows[0]?.cells||[])].map(c=>norm103(c.textContent));
+  const headers=[...tableHeaders,firstBody].find(h=>h.some(c=>/^(?:コース|進入コース|実進入)$/.test(c))&&h.some(c=>Object.values(courseLabels146).includes(c)||c==='平均スタートタイミング'));
+  // If an official table names each field explicitly, read each column by its own header;
+  // never treat an aggregate or a calculated CSS bar width as an individual rate.
+  const headerAllowed=!!kind||/^(?:全国)?コース別成績(?:[^地節]{0,12})?$/.test(name);
+  if((!kind&&(!headers||!headerAllowed))||rows.length<6)continue;
+  const entries=rows.map(row=>({cells:[...row.cells],n:courseNumber(row.cells[0]?.textContent)})).filter(x=>x.n);
+  if(entries.length!==6||new Set(entries.map(x=>x.n)).size!==6)throw Error('公式表の1～6コースを重複なしで確認できません。');
+  for(const {cells,n} of entries){
+   const r=records[n-1],cell=cells.at(-1);
+   if(kind&&cells.length>=2&&cell){
+    const officialLabels=[...cell.querySelectorAll(kind==='top3_rate_pct'?'.table1_progress2Label':'.table1_progress1Label,.table1_progress2Label,.table1_progress3Label')];
+    const printed=officialLabels.length===1?officialLabels[0].textContent:cell.textContent;
+    const v=strictCourseValue146(kind,printed);
+    if(v!=null)put(r,kind,v);
+    else{
+     const spans=[...cell.querySelectorAll('span,p,div')].filter(x=>!x.children.length).map(x=>strictCourseValue146(kind,x.textContent)).filter(x=>x!=null);
+     if(spans.length===1)put(r,kind,spans[0]);
+    }
+    if(kind==='top3_rate_pct')for(const [key,value] of Object.entries(officialCourseChart146(table,cell,r.top3_rate_pct))){
+     put(r,key,value);
+     if(!chartSources.has(n))chartSources.set(n,new Set());
+     chartSources.get(n).add(key);
+    }
+    if(kind==='top3_rate_pct')for(const node of cell.querySelectorAll('[title],[aria-label]')){
+     const label=node.getAttribute('aria-label')||node.getAttribute('title')||'';
+     const match=norm103(label).match(/^([123])着率[:：]?(\d{1,3}(?:\.\d{1,3})?%)$/);
+     if(match){
+      const key=courseFields146[Number(match[1])-1];
+      put(r,key,strictCourseValue146(key,match[2]));
+     }
+    }
+   }
+   if(headers&&headerAllowed&&headers.length===cells.length)for(const key of courseFields146){
+    const idx=headers.findIndex(h=>h===courseLabels146[key]||(key==='average_st'&&h==='平均スタートタイミング'));
+    if(idx>0)put(r,key,strictCourseValue146(key,cells[idx].textContent));
+   }
+  }
+ }
+ if(!known.size||!records.some(r=>courseFields146.some(key=>r[key]!=null)))throw Error('公式のコース別数値を確認できません。');
+ for(const r of records){
+  const keys=[...(chartSources.get(r.course)||[])].filter(k=>r[k]!=null);
+  if(keys.length)r.chart_rounded_rate_fields=keys;
+ }
+ return {registration_number:reg,scope:'official_profile_unfiltered',course_basis:'actual_entry_course',venue_code:null,source_url:courseUrl146(reg),
+  read_at_jst:asOf,period_start_jst:null,period_end_jst:null,source_as_of_jst:null,predeadline_confirmed:false,courses:records};
+}
+let courseScope146='',courseSeq146=0,courseIssues146=[];
+const courseRecords146=new Map();
+function syncIndividualCourse146(current){
+ const scope=bind102(current);
+ if(scope!==courseScope146){
+  courseScope146=scope;++courseSeq146;courseRecords146.clear();courseIssues146=[];$('courseFiles146').value='';
+ }
+ return scope;
+}
+function addIndividualCourse146(out,current){
+ syncIndividualCourse146(current);
+ if(out&&courseRecords146.size){
+  const records=out.current_session.data.racers.map(r=>courseRecords146.get(r.registration_number)).filter(Boolean);
+  if(records.length)out.individual_course_performance={schema:'boat-racer-individual-course/1.0',race_id:out.race_id,handling:'reference_only',racers:records};
+ }
+ return out;
+}
+function renderIndividualCourse146(current){
+ syncIndividualCourse146(current);
+ const tpl=template102(current),regs=tpl?.racers||[],list=$('courseLinks146');
+ const key=regs.map(r=>r.registration_number).join('/');
+ if(list.dataset.regs!==key){
+  list.dataset.regs=key;list.replaceChildren(...regs.map((r,i)=>{
+   const li=document.createElement('li'),a=document.createElement('a');
+   a.href=courseUrl146(r.registration_number);a.target='_blank';a.rel='noopener noreferrer';
+   a.textContent=(i+1)+'号艇 '+(current.racers[i].name||r.registration_number)+' の公式コース別成績';li.append(a);return li;
+  }));
+ }
+ $('courseFiles146').disabled=!regs.length;
+ $('courseStatus146').textContent=!regs.length?'先に出走表で6選手の登録番号を確認してください。':
+  '取込 '+courseRecords146.size+'/6艇（場の指定なし・参考）。'+(courseIssues146.length?' 要確認 '+courseIssues146.length+'件。':'');
+ const details=$('courseIssues146');details.hidden=!courseIssues146.length;
+ $('courseIssueRows146').replaceChildren(...courseIssues146.map(reason=>{const li=document.createElement('li');li.textContent=reason;return li;}));
+ const rows=$('courseRows146');
+ const previous=new Set([...rows.querySelectorAll('details[open]')].map(el=>el.dataset.reg));
+ rows.replaceChildren(...regs.flatMap((r,i)=>{
+  const data=courseRecords146.get(r.registration_number);if(!data)return [];
+  const details=document.createElement('details'),summary=document.createElement('summary'),wrap=document.createElement('div');
+  details.dataset.reg=r.registration_number;details.open=previous.has(r.registration_number);
+  summary.textContent=(i+1)+'号艇 '+(current.racers[i].name||r.registration_number)+' ／ 実進入1～6コース';
+  wrap.style.overflowX='auto';
+  const table=document.createElement('table'),head=table.createTHead().insertRow(),body=table.createTBody();
+  for(const label of ['実進入',...courseFields146.map(k=>courseLabels146[k])]){
+   const th=document.createElement('th');th.scope='col';th.textContent=label;head.append(th);
+  }
+  for(const course of data.courses){
+   const row=body.insertRow();
+   for(const [j,key] of ['course',...courseFields146].entries()){
+    const cell=row.insertCell();cell.textContent=course[key]==null?'未確認':j&&key.endsWith('_pct')?course[key]+'%'+(course.chart_rounded_rate_fields?.includes(key)?' ※':''):key==='average_st'?course[key].toFixed(course[key]*100%1>1e-8&&course[key]*100%1<0.99999999?3:2):String(course[key]);
+   }
+  }
+  wrap.append(table);details.append(summary,wrap);
+  const p=document.createElement('p');p.className='muted';p.textContent='集計期間・公開時点は未確認。読込 '+data.read_at_jst+'。';details.append(p);return [details];
+ }));
+}
+$('courseFiles146').onchange=async e=>{
+ const input=e.currentTarget,files=[...input.files||[]];input.value='';
+ const current=currentResearch101(),scope=syncIndividualCourse146(current),tpl=template102(current),seq=++courseSeq146;
+ const active=()=>scope===bind102(currentResearch101())&&seq===courseSeq146;
+ if(!tpl||!files.length)return;
+ if(files.length>6){courseIssues146=['一度に6ファイルまで選べます。'];renderResearch101();return;}
+ const roster=new Set(tpl.racers.map(r=>r.registration_number)),groups=new Map(),errors=[];
+ const signature=doc=>JSON.stringify(doc.courses);
+ const name=file=>String(file.name||'HTML').slice(0,100);
+ for(const file of files){
+  try{
+   const html=await fileHtml109(file,'course');if(!active())return;
+   const doc=parseCourse146(html);
+   const reg=doc.registration_number;
+   if(!roster.has(reg))throw Error('登録番号 '+reg+' は対象の6選手に含まれません。');
+   if(!groups.has(reg))groups.set(reg,[]);
+   groups.get(reg).push({doc,file});
+  }catch(err){if(!active())return;errors.push(name(file)+'：'+err.message);}
+ }
+ if(!active())return;
+ for(const [reg,entries] of groups){
+  const old=courseRecords146.get(reg);
+  if(old){
+   for(const candidate of entries)if(signature(old)!==signature(candidate.doc))errors.push(name(candidate.file)+'：既に読んだコース別成績と異なり、上書きしません。');
+  }else if(new Set(entries.map(e=>signature(e.doc))).size!==1){
+   for(const candidate of entries)errors.push(name(candidate.file)+'：同じ登録番号のコース別成績が矛盾するため保留。');
+  }else courseRecords146.set(reg,entries[0].doc);
+ }
+ courseIssues146=errors;renderResearch101();
+};
+
 function outputPast104(current){
  syncOfficial104(current);
- if(importedPast102)return combined102(current,importedPast102);
+ if(importedPast102)return addIndividualCourse146(combined102(current,importedPast102),current);
  const doc=officialPastFor104(current,[...official104.values()]);
  const out=combined102(current,doc);
  if(out&&doc){
@@ -2970,7 +3211,7 @@ function outputPast104(current){
   out.past_three.retrieved_at_jst=null; // Each page has its own timestamp (paste time is not fetch time).
  }
  appendSupplement142(out);
- return out;
+ return addIndividualCourse146(out,current);
 }
 function renderOfficial104(current){
  const from=currentFloor139(current),start=current?.current_meeting_start_jst;
