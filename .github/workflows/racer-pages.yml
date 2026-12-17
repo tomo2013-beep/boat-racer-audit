@@ -12,7 +12,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 19
     permissions:
       contents: read
       pages: read
@@ -30,14 +30,16 @@ jobs:
       - uses: actions/cache@v4
         with:
           path: .k-cache
-          key: racer-official-k-v1-${{ steps.jst.outputs.day }}
-          restore-keys: racer-official-k-v1-
+          key: racer-official-k-v2-${{ steps.jst.outputs.day }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            racer-official-k-v2-
+            racer-official-k-v1-
       - name: Validate official results and prepare site
         run: |
           set -euo pipefail
           mkdir -p _site/data/k
           git archive HEAD index.html manifest.webmanifest icon-180.png icon-192.png icon-512.png | tar -xf - -C _site
-          node scripts/build-k-index.mjs .k-cache
+          node scripts/build-k-index.mjs .k-cache --seed scripts/k-bootstrap-20261217.json.gz.b64 --preserve-public
           node --input-type=module <<'JS'
           import fs from 'node:fs';
           const manifest=JSON.parse(fs.readFileSync('.k-cache/manifest.json','utf8'));
