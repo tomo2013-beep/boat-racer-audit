@@ -24,8 +24,8 @@ const today=new Date(Date.now()+9*3600000).toISOString().slice(0,10);
 const flag=x=>flags.includes(x)?flags[flags.indexOf(x)+1]:null;
 const selected=flag('--dates');
 const dates=selected?(await fs.readFile(selected,'utf8')).trim().split(/\s+/):
- Array.from({length:90},(_,i)=>new Date(Date.parse(today+'T00:00:00Z')-(i+1)*86400000).toISOString().slice(0,10));
-if(dates.length>90||!dates.every(d=>ctx.validDate101(d)&&d<today)||new Set(dates).size!==dates.length)
+ Array.from({length:100},(_,i)=>new Date(Date.parse(today+'T00:00:00Z')-(i+1)*86400000).toISOString().slice(0,10));
+if(dates.length>100||!dates.every(d=>ctx.validDate101(d)&&d<today)||new Set(dates).size!==dates.length)
  throw Error('invalid dates');
 const fixtures=flag('--fixtures');
 const ready=new Set(), failures=new Map(), retries=[];
