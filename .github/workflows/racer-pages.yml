@@ -47,6 +47,7 @@ jobs:
           fs.copyFileSync('.k-cache/manifest.json','_site/data/k/manifest.json');
           for (const name of fs.readdirSync('.k-cache')) if (/^\d{4}-\d{2}-\d{2}\.json$/.test(name)&&!manifest.dates.includes(name.slice(0,-5))) fs.unlinkSync('.k-cache/'+name);
           JS
+          node scripts/build-k-racer-index.mjs _site/data/k _site/data/k/racers _site/index.html
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
