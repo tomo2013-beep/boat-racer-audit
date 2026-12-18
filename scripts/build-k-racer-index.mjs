@@ -9,7 +9,7 @@ function section(a,b){const i=html.indexOf(a),j=html.indexOf(b,i+a.length);if(i<
 const c=vm.createContext({});
 vm.runInContext(section('const VENUES=','const BRANCHES=')+section('function validDate101(', 'function runOrder101(')+section('function kArchiveUrl112(', 'function parseDaily112(')+section('function decodePublishedDaily171(', 'async function autoPublishedDaily171('),c);
 const manifest=JSON.parse(fs.readFileSync(path.join(input,'manifest.json'),'utf8'));
-if(manifest.schema!=='boat-official-k-catalog/1.0'||!Array.isArray(manifest.dates)||manifest.dates.length>90||
+if(manifest.schema!=='boat-official-k-catalog/1.0'||!Array.isArray(manifest.dates)||manifest.dates.length>100||
  !manifest.dates.every(c.validDate101)||new Set(manifest.dates).size!==manifest.dates.length)throw Error('Invalid K catalog');
 const dates=[...manifest.dates].sort(),buckets=new Map();
 for(const [d,day] of dates.entries()){
